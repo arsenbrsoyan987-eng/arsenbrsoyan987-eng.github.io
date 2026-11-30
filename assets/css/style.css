@@ -1956,6 +1956,34 @@ button { font: inherit; cursor: pointer; }
   max-width: 860px;
 }
 
+/* ---------- Финал секции результата ---------- */
+
+.result__close {
+  margin-top: clamp(44px, 5vw, 64px);
+  padding: clamp(30px, 3.6vw, 48px);
+  background: var(--ink-2);
+  border-left: 2px solid var(--brass);
+  max-width: 900px;
+}
+
+.result__lead {
+  margin: 0 0 16px;
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.3vw, 30px);
+  line-height: 1.3;
+  color: #fff;
+}
+
+.result__close p:not(.result__lead) {
+  margin: 0 0 16px;
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: #d8dae0;
+  max-width: 72ch;
+}
+
+.result__close p:last-child { margin-bottom: 0; }
+
 /* ---------- Сценарии входа ---------- */
 
 .scen {
@@ -2170,6 +2198,9 @@ button { font: inherit; cursor: pointer; }
   .safety { margin-top: 34px; }
   .scen { grid-template-columns: 1fr; }
   .schools__grid { grid-template-columns: 1fr 1fr; }
+  .lessons__row { grid-template-columns: 56px 1fr; gap: 18px; }
+  .lessons__ask { margin-top: 34px; }
+  .result__close { margin-top: 34px; }
   .week { margin-top: 34px; }
   .week__grid { grid-template-columns: 1fr 1fr; }
 
@@ -2219,6 +2250,10 @@ button { font: inherit; cursor: pointer; }
   .calc { padding: 24px 22px; }
 
   .scen__card { padding: 24px 22px; }
+
+  .lessons__row { grid-template-columns: 44px 1fr; gap: 14px; padding: 22px 0; }
+  .lessons__ask { padding: 24px 22px; }
+  .result__close { padding: 26px 22px; }
 
   .tl__row { gap: 10px; }
   .tl__meter { max-width: 100%; }
