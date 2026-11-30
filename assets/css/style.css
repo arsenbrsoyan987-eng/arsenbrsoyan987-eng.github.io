@@ -687,6 +687,75 @@ button { font: inherit; cursor: pointer; }
   max-width: 100% !important;
 }
 
+/* ---------- Средства подготовки в течение года ---------- */
+
+.means {
+  margin-top: clamp(40px, 5vw, 64px);
+  padding: clamp(28px, 3.4vw, 48px);
+  background: var(--ink);
+  color: #d8dae0;
+}
+
+.means__head { max-width: 720px; }
+
+.means__title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.15;
+  color: #fff;
+  margin: 0 0 18px;
+}
+
+.means__lead {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--muted-l);
+}
+
+.means__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin-top: clamp(28px, 3vw, 40px);
+  background: var(--line-l);
+}
+
+.means__item {
+  background: var(--ink);
+  padding: clamp(20px, 2.2vw, 30px);
+}
+
+.means__item:nth-child(5) { grid-column: 1 / -1; }
+
+.means__when {
+  display: block;
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.means__item h4 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(19px, 1.9vw, 24px);
+  line-height: 1.2;
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.means__item p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--muted-l);
+  max-width: 60ch;
+}
+
 /* ---------- Шаги ---------- */
 
 .steps {
@@ -779,6 +848,63 @@ button { font: inherit; cursor: pointer; }
   gap: 20px;
   align-items: stretch;
 }
+
+/* ---------- Разовая тренировка ---------- */
+
+.oneshot {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(28px, 4vw, 64px);
+  margin-top: 20px;
+  padding: clamp(28px, 3.4vw, 44px);
+  background: var(--paper);
+  border: 1px solid var(--brass);
+  align-items: center;
+}
+
+.oneshot__label {
+  margin: 0 0 14px;
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 600;
+}
+
+.oneshot__name {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(26px, 2.6vw, 34px);
+  line-height: 1.1;
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+
+.oneshot__sum {
+  font-family: var(--serif);
+  font-size: clamp(38px, 4vw, 52px);
+  line-height: 1;
+  margin: 0 0 12px;
+  color: var(--brass);
+}
+
+.oneshot__term {
+  margin: 0 0 22px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.oneshot__body p {
+  margin: 0 0 18px;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+.oneshot__body strong { color: var(--ink); font-weight: 600; }
+
+.oneshot .btn { margin-top: 4px; }
 
 .price {
   background: var(--paper);
@@ -1530,6 +1656,7 @@ button { font: inherit; cursor: pointer; }
 
   .prices { grid-template-columns: 1fr; }
   .price--feature { order: -1; }
+  .oneshot { grid-template-columns: 1fr; gap: 26px; }
 
   .principles { grid-template-columns: 1fr 1fr; }
   .prices__foot { grid-template-columns: 1fr; }
@@ -1565,6 +1692,9 @@ button { font: inherit; cursor: pointer; }
   .steps__num { padding-top: 0; }
 
   .principles { grid-template-columns: 1fr; }
+
+  .means__grid { grid-template-columns: 1fr; }
+  .means__item:nth-child(5) { grid-column: auto; }
 
   .about__facts { grid-template-columns: 1fr; }
 
