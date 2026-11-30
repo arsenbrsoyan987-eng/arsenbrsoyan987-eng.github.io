@@ -760,11 +760,22 @@ button { font: inherit; cursor: pointer; }
 
 .check--tight li { color: var(--muted-l); font-size: 15px; margin-bottom: 14px; }
 
+.method__foot {
+  margin: 30px 0 0;
+  padding-top: 26px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--serif);
+  font-size: clamp(17px, 1.7vw, 22px);
+  line-height: 1.45;
+  color: #fff;
+  max-width: 720px;
+}
+
 /* ---------- Цены ---------- */
 
 .prices {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   align-items: stretch;
 }
