@@ -1865,6 +1865,97 @@ button { font: inherit; cursor: pointer; }
   max-width: 860px;
 }
 
+/* ---------- Уроки длинной дистанции ---------- */
+
+.lessons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lessons__row {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: clamp(18px, 2.6vw, 40px);
+  align-items: start;
+  padding: clamp(26px, 3vw, 38px) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.lessons__row:first-child { border-top: 1px solid var(--line); }
+
+.lessons__num {
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1;
+  color: var(--brass);
+  padding-top: 4px;
+}
+
+.lessons__body h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(22px, 2.3vw, 31px);
+  line-height: 1.2;
+  margin: 0 0 12px;
+  color: var(--ink);
+}
+
+.lessons__body p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.68;
+  color: var(--muted);
+  max-width: 74ch;
+}
+
+/* Опросник: те же пять вопросов, но в виде рабочей формы */
+.lessons__ask {
+  margin-top: clamp(40px, 4.6vw, 60px);
+  padding: clamp(28px, 3.2vw, 44px);
+  background: var(--paper-2);
+  border-left: 2px solid var(--brass);
+  max-width: 900px;
+}
+
+.lessons__label {
+  margin: 0 0 20px;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 600;
+}
+
+.ask__list {
+  margin: 0;
+  padding-left: 22px;
+  color: var(--text);
+  font-size: 15.5px;
+}
+
+.ask__list li { margin-bottom: 10px; }
+
+.ask__list li::marker { color: var(--brass); font-weight: 600; }
+
+.lessons__note {
+  margin: 22px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.lessons__foot {
+  margin: clamp(32px, 4vw, 46px) 0 0;
+  font-family: var(--serif);
+  font-size: clamp(19px, 2.1vw, 27px);
+  line-height: 1.42;
+  color: var(--ink);
+  max-width: 860px;
+}
+
 /* ---------- Сценарии входа ---------- */
 
 .scen {
