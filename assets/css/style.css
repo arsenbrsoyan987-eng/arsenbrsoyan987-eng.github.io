@@ -565,6 +565,136 @@ button { font: inherit; cursor: pointer; }
   max-width: 720px;
 }
 
+/* ---------- Скорость · сила · выносливость ---------- */
+
+.qualities {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin-top: clamp(44px, 5vw, 72px);
+  background: var(--line);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.quality {
+  background: var(--paper);
+  padding: clamp(26px, 2.6vw, 38px);
+}
+
+.quality__num {
+  display: block;
+  font-family: var(--serif);
+  font-size: 30px;
+  line-height: 1;
+  color: var(--brass);
+  margin-bottom: 14px;
+}
+
+.quality h3 {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.quality__sport,
+.quality__biz {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.quality__bridge,
+.quality__diff {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.quality__bridge strong,
+.quality__diff strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 600;
+}
+
+/* Цель · стратегия · план */
+
+.goal {
+  margin-top: clamp(44px, 5vw, 72px);
+  padding: clamp(30px, 3.4vw, 52px);
+  background: var(--ink);
+  color: #fff;
+}
+
+.goal__title {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.18;
+  color: #fff;
+}
+
+.goal__lead {
+  margin: 18px 0 0;
+  max-width: 78ch;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--brass-l);
+}
+
+.goal__cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin-top: clamp(28px, 3vw, 40px);
+  background: var(--line-l);
+}
+
+.goal__col {
+  background: var(--ink);
+  padding: 24px 26px;
+}
+
+.goal__col h4 {
+  margin: 0 0 12px;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 600;
+}
+
+.goal__col p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #d8dae0;
+}
+
+.goal__foot {
+  margin: clamp(26px, 3vw, 38px) 0 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line-l);
+  font-family: var(--serif);
+  font-size: clamp(19px, 2vw, 26px);
+  line-height: 1.42;
+  color: #fff;
+  max-width: 760px;
+}
+
 /* ---------- Не зал ---------- */
 
 .table--dark { border-top-color: rgba(255, 255, 255, 0.16); }
@@ -1947,6 +2077,31 @@ button { font: inherit; cursor: pointer; }
   color: var(--muted);
 }
 
+.lessons__quote {
+  margin: clamp(36px, 4.4vw, 54px) 0 0;
+  padding-left: clamp(20px, 2.4vw, 34px);
+  border-left: 2px solid var(--brass);
+  max-width: 860px;
+}
+
+.lessons__quote p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.5vw, 32px);
+  line-height: 1.36;
+  color: var(--ink);
+}
+
+.lessons__quote cite {
+  display: block;
+  margin-top: 16px;
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .lessons__foot {
   margin: clamp(32px, 4vw, 46px) 0 0;
   font-family: var(--serif);
@@ -2134,6 +2289,9 @@ button { font: inherit; cursor: pointer; }
 @media (max-width: 900px) {
   .versus { grid-template-columns: 1fr; gap: 40px; }
   .versus__note { padding-left: 18px; }
+  .qualities { grid-template-columns: 1fr; }
+  .goal__cols { grid-template-columns: 1fr; }
+  .goal__col { padding: 24px 0; }
   .nav {
     position: fixed;
     inset: 0 0 auto 0;
@@ -2249,10 +2407,15 @@ button { font: inherit; cursor: pointer; }
   .econ { grid-template-columns: 1fr; }
   .calc { padding: 24px 22px; }
 
+  .quality { padding: 24px 22px; }
+  .goal { padding: 28px 22px; }
+  .goal__col { padding: 20px 0; }
+
   .scen__card { padding: 24px 22px; }
 
   .lessons__row { grid-template-columns: 44px 1fr; gap: 14px; padding: 22px 0; }
   .lessons__ask { padding: 24px 22px; }
+  .lessons__quote { padding-left: 18px; }
   .result__close { padding: 26px 22px; }
 
   .tl__row { gap: 10px; }
