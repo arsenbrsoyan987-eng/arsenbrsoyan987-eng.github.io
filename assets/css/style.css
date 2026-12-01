@@ -1042,14 +1042,6 @@ button { font: inherit; cursor: pointer; }
   margin: 0 0 26px;
 }
 
-.method__cols {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px 48px;
-}
-
-.check--tight li { color: var(--muted-l); font-size: 15px; margin-bottom: 14px; }
-
 .method__foot {
   margin: 30px 0 0;
   padding-top: 26px;
@@ -1060,6 +1052,15 @@ button { font: inherit; cursor: pointer; }
   color: #fff;
   max-width: 720px;
 }
+
+.method__foot a {
+  color: var(--brass-l);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.method__foot a:hover { color: var(--brass); }
 
 /* ---------- Цены ---------- */
 
@@ -2648,8 +2649,6 @@ button { font: inherit; cursor: pointer; }
 
   .hero__stats { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
   .hero__scroll { display: none; }
-
-  .method__cols { grid-template-columns: 1fr; }
 
   .econ { grid-template-columns: 1fr; }
   .calc { margin-top: 32px; }
