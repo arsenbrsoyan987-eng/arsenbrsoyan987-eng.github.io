@@ -1062,6 +1062,37 @@ button { font: inherit; cursor: pointer; }
 
 .method__foot a:hover { color: var(--brass); }
 
+/* «Уроки длинной дистанции» — бывший отдельный блок, вшит в метод */
+.method__lessons {
+  margin-top: clamp(56px, 6vw, 88px);
+  padding-top: clamp(44px, 5vw, 72px);
+  border-top: 1px solid var(--line);
+}
+
+.method__lessons .section__head { margin-bottom: clamp(28px, 3.4vw, 48px); }
+
+.lessons__title {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(28px, 3.2vw, 44px);
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.lessons__title--light { color: #fff; }
+
+/* «Почему не зал» — бывший отдельный блок, вшит в форматы тёмной врезкой */
+.formats__versus {
+  margin-top: clamp(56px, 6vw, 88px);
+  padding: clamp(44px, 5vw, 72px) clamp(24px, 3.4vw, 52px);
+}
+
+.formats__versus .section__head { margin-bottom: clamp(28px, 3.4vw, 48px); }
+
+.formats__versus .table { margin-bottom: clamp(8px, 1vw, 16px); }
+
 /* ---------- Цены ---------- */
 
 .prices {
