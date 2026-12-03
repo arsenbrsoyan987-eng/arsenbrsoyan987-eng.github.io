@@ -749,66 +749,12 @@ button { font: inherit; cursor: pointer; }
   color: var(--muted);
 }
 
-.cycle__grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1px;
-  margin-top: clamp(28px, 3vw, 40px);
-  background: var(--line);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-
-.cycle__item {
-  background: var(--paper);
-  padding: 26px 28px;
-}
-
-.cycle__item h4 {
-  margin: 0 0 14px;
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: clamp(20px, 2vw, 26px);
-  line-height: 1.25;
-  color: var(--ink);
-}
-
-.cycle__item p {
-  margin: 0 0 14px;
-  font-size: 15px;
-  line-height: 1.6;
+.cycle__text {
+  margin: 18px 0 0;
+  max-width: 72ch;
+  font-size: 15.5px;
+  line-height: 1.65;
   color: var(--text);
-}
-
-.cycle__item p:last-child { margin-bottom: 0; }
-
-.cycle__biz {
-  padding-top: 14px;
-  border-top: 1px solid var(--line);
-  font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--muted);
-}
-
-.cycle__biz strong {
-  display: block;
-  margin-bottom: 4px;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--brass);
-  font-weight: 600;
-}
-
-.cycle__foot {
-  margin: clamp(24px, 3vw, 36px) 0 0;
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-  font-family: var(--serif);
-  font-size: clamp(19px, 2vw, 26px);
-  line-height: 1.42;
-  color: var(--ink);
-  max-width: 760px;
 }
 
 /* ---------- Не зал ---------- */
@@ -2659,7 +2605,6 @@ button { font: inherit; cursor: pointer; }
   .qualities { grid-template-columns: 1fr; }
   .goal__cols { grid-template-columns: 1fr; }
   .goal__col { padding: 24px 0; }
-  .cycle__grid { grid-template-columns: 1fr; }
   .audit__row { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; }
   .audit__row--head { display: none; }
   .audit__sport::before,
@@ -2797,7 +2742,6 @@ button { font: inherit; cursor: pointer; }
   .goal__col { padding: 20px 0; }
 
   .cycle { padding: 28px 22px; }
-  .cycle__item { padding: 22px 0; }
 
   .scen__card { padding: 24px 22px; }
 
