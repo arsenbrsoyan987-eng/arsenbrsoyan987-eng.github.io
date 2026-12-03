@@ -2028,6 +2028,30 @@ button { font: inherit; cursor: pointer; }
   color: var(--muted);
 }
 
+/* Десять причин живут в тёмной секции ресурса — сетка карточек
+   наследует ту же палитру, что и .card--dark рядом. */
+.section--dark .reasons { border-top-color: rgba(255, 255, 255, 0.14); }
+
+.section--dark .reasons__label { color: var(--brass-l); }
+
+.section--dark .reasons__lead { color: var(--muted-l); }
+
+.section--dark .reasons__grid {
+  background: rgba(255, 255, 255, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.12);
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.section--dark .reasons__item { background: var(--ink); }
+
+.section--dark .reasons__item:hover { background: var(--ink-2); }
+
+.section--dark .reasons__num { color: var(--brass-l); }
+
+.section--dark .reasons__item h4 { color: #fff; }
+
+.section--dark .reasons__item p { color: var(--muted-l); }
+
 /* ---------- Школы подготовки ---------- */
 
 .schools {
