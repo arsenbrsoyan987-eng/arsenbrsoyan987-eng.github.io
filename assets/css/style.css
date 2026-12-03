@@ -2265,31 +2265,6 @@ button { font: inherit; cursor: pointer; }
   color: var(--muted);
 }
 
-.lessons__quote {
-  margin: clamp(36px, 4.4vw, 54px) 0 0;
-  padding-left: clamp(20px, 2.4vw, 34px);
-  border-left: 2px solid var(--brass);
-  max-width: 860px;
-}
-
-.lessons__quote p {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: clamp(21px, 2.5vw, 32px);
-  line-height: 1.36;
-  color: var(--ink);
-}
-
-.lessons__quote cite {
-  display: block;
-  margin-top: 16px;
-  font-style: normal;
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
 .lessons__foot {
   margin: clamp(32px, 4vw, 46px) 0 0;
   font-family: var(--serif);
@@ -2828,7 +2803,6 @@ button { font: inherit; cursor: pointer; }
 
   .lessons__row { grid-template-columns: 44px 1fr; gap: 14px; padding: 22px 0; }
   .lessons__ask { padding: 24px 22px; }
-  .lessons__quote { padding-left: 18px; }
   .result__close { padding: 26px 22px; }
 
   .tl__row { gap: 10px; }
