@@ -2573,7 +2573,7 @@ button { font: inherit; cursor: pointer; }
 /* ---------- Аудит дефицитов (метод) ---------- */
 
 .audit {
-  margin-bottom: clamp(40px, 4.6vw, 60px);
+  margin-top: clamp(44px, 5vw, 72px);
   padding: clamp(28px, 3.4vw, 48px);
   background: var(--paper-2);
   border-left: 2px solid var(--brass);
