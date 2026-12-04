@@ -1438,7 +1438,16 @@ button { font: inherit; cursor: pointer; }
 .faq__a {
   overflow: hidden;
   max-height: 0;
-  transition: max-height 0.42s cubic-bezier(0.3, 0.7, 0.2, 1);
+  /* Закрытая панель скрыта и от скринридера, иначе её текст читается
+     вместе с открытым вопросом. Задержка visibility равна времени
+     анимации, чтобы сворачивание оставалось плавным. */
+  visibility: hidden;
+  transition: max-height 0.42s cubic-bezier(0.3, 0.7, 0.2, 1), visibility 0s linear 0.42s;
+}
+
+.faq__a.is-open {
+  visibility: visible;
+  transition: max-height 0.42s cubic-bezier(0.3, 0.7, 0.2, 1), visibility 0s;
 }
 
 .faq__a p {
@@ -1583,6 +1592,25 @@ button { font: inherit; cursor: pointer; }
 
 .form__field.has-error input,
 .form__field.has-error textarea { border-bottom-color: #c4634f; }
+
+.form__field-error {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #e0a08c;
+}
+
+.form__field-error--check { margin-top: -2px; }
+
+.form__error {
+  margin: 22px 0 0;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #f0c0b0;
+  border-left: 2px solid #c4634f;
+  background: rgba(196, 99, 79, 0.12);
+}
 
 .form__check {
   display: flex;
@@ -1837,6 +1865,10 @@ button { font: inherit; cursor: pointer; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .hero__media img { animation: none; }
   .hero__scroll i { animation: none; }
+  /* Панели FAQ раскрываются без задержки visibility, иначе свёрнутая
+     анимация оставила бы ответ невидимым на 0.42 с. */
+  .faq__a,
+  .faq__a.is-open { transition: none; }
   html { scroll-behavior: auto; }
 }
 
@@ -2941,4 +2973,80 @@ button { font: inherit; cursor: pointer; }
   .faq__q { padding-right: 36px; }
 
   .footer__bottom { flex-direction: column; gap: 10px; }
+}
+
+/* ---------- Печать ----------
+   Страницу печатают, чтобы показать её врачу или партнёру, поэтому
+   всё интерактивное убрано, а скрытое содержимое распечатано. */
+@media print {
+  .header,
+  .hero__media,
+  .hero__veil,
+  .hero__scroll,
+  .burger,
+  .nav,
+  .nav__cta,
+  .header__phone,
+  .form,
+  .form__result,
+  .btn,
+  .skip { display: none !important; }
+
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11.5pt;
+  }
+
+  .section,
+  .section--dark,
+  .card--dark,
+  .goal,
+  .goal__col,
+  .means__item,
+  .price--feature,
+  .week,
+  .footer {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  /* Тёмные секции печатаются чёрным по белому: их декоративные цвета
+     на печати теряются, а контактные данные должны читаться. */
+  .section--dark h1,
+  .section--dark h2,
+  .section--dark h3,
+  .section--dark h4,
+  .section--dark p,
+  .section--dark li,
+  .section--dark span,
+  .section--dark strong,
+  .card--dark h3,
+  .card--dark p,
+  .week__title,
+  .week__foot,
+  .contact__list a,
+  .contact__list p,
+  .footer a,
+  .footer p {
+    color: #000 !important;
+  }
+
+  .hero { padding: 0 0 24px; min-height: 0; }
+  .hero__inner { padding: 0; }
+  .hero__actions { display: none !important; }
+
+  /* Раскрытые и свёрнутые ответы FAQ печатаются целиком. */
+  .faq__a { max-height: none !important; visibility: visible !important; }
+  .faq__q i { display: none !important; }
+
+  .reveal { opacity: 1 !important; transform: none !important; }
+
+  a[href^="http"]::after,
+  a[href^="mailto"]::after { content: " (" attr(href) ")"; font-size: 9pt; }
+  a[href^="#"]::after { content: ""; }
+
+  .section { page-break-inside: auto; }
+  h1, h2, h3, h4 { page-break-after: avoid; }
+  .card, .quality, .price, .faq__item { page-break-inside: avoid; }
 }

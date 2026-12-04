@@ -79,11 +79,13 @@
         var oPanel = other.querySelector('.faq__a');
         if (oBtn !== btn && oBtn.getAttribute('aria-expanded') === 'true') {
           oBtn.setAttribute('aria-expanded', 'false');
+          oPanel.classList.remove('is-open');
           oPanel.style.maxHeight = '0px';
         }
       });
 
       btn.setAttribute('aria-expanded', String(!isOpen));
+      panel.classList.toggle('is-open', !isOpen);
       panel.style.maxHeight = isOpen ? '0px' : panel.scrollHeight + 'px';
     });
   });
@@ -111,37 +113,53 @@
   var MAIL = 'vtoroedyhanie2@yandex.ru';
 
   if (form && result) {
+    var errorBox = document.getElementById('form-error');
+
+    /* Каждое поле показывает свою подсказку, поэтому состояние поля,
+       текст ошибки и aria-invalid меняются одним вызовом. */
+    var markField = function (input, invalid) {
+      var field = input.closest('.form__field');
+      var msg = document.getElementById(input.getAttribute('aria-describedby') || '');
+      if (field) field.classList.toggle('has-error', invalid);
+      if (msg) msg.hidden = !invalid;
+      if (invalid) {
+        input.setAttribute('aria-invalid', 'true');
+      } else {
+        input.removeAttribute('aria-invalid');
+      }
+    };
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
       var name = form.elements.name;
       var contact = form.elements.contact;
       var consent = document.getElementById('consent');
-      var ok = true;
-
-      [name, contact].forEach(function (input) {
-        var field = input.closest('.form__field');
-        if (!input.value.trim()) {
-          field.classList.add('has-error');
-          ok = false;
-        } else {
-          field.classList.remove('has-error');
-        }
-      });
-
       var checkWrap = consent.closest('.form__check');
-      if (!consent.checked) {
-        checkWrap.classList.add('has-error');
-        ok = false;
-      } else {
-        checkWrap.classList.remove('has-error');
-      }
+      var consentWrap = document.getElementById('consent-err');
+      var problems = [];
 
-      if (!ok) {
+      if (!name.value.trim()) { problems.push('имя'); }
+      if (!contact.value.trim()) { problems.push('контакт для ответа'); }
+      markField(name, !name.value.trim());
+      markField(contact, !contact.value.trim());
+
+      var consentOk = consent.checked;
+      checkWrap.classList.toggle('has-error', !consentOk);
+      if (consentWrap) consentWrap.hidden = consentOk;
+      if (!consentOk) { problems.push('согласие на обработку данных'); }
+
+      if (problems.length) {
+        if (errorBox) {
+          errorBox.textContent = 'Нужно заполнить: ' + problems.join(', ') + '.';
+          errorBox.hidden = false;
+        }
         var firstError = form.querySelector('.has-error input, .has-error textarea');
         if (firstError) firstError.focus();
         return;
       }
+
+      if (errorBox) { errorBox.hidden = true; errorBox.textContent = ''; }
 
       var text = [
         'Заявка с сайта ВИТОК',
@@ -164,11 +182,14 @@
     });
 
     form.addEventListener('input', function (e) {
-      var field = e.target.closest('.form__field');
-      if (field) field.classList.remove('has-error');
       if (e.target.id === 'consent') {
-        e.target.closest('.form__check').classList.remove('has-error');
+        var wrap = e.target.closest('.form__check');
+        var consentNote = document.getElementById('consent-err');
+        wrap.classList.remove('has-error');
+        if (consentNote) consentNote.hidden = true;
+        return;
       }
+      if (e.target.matches('input, textarea')) markField(e.target, false);
     });
 
     if (copyBtn) {
