@@ -549,7 +549,7 @@ button { font: inherit; cursor: pointer; }
   border-top: 1px solid var(--line);
 }
 
-.systems + .table { margin-top: clamp(40px, 4.6vw, 60px); }
+.assets + .table { margin-top: clamp(40px, 4.6vw, 60px); }
 
 .table__row {
   display: grid;
@@ -584,6 +584,38 @@ button { font: inherit; cursor: pointer; }
   font-size: 10.5px !important;
   color: var(--brass) !important;
   letter-spacing: 0.2em;
+}
+
+/* Таблица по статьям актива: название + две развёрнутые колонки.
+   Первый span остаётся подписью строки и на узких экранах, где колонки
+   складываются в столбец, поэтому у ячеек есть свои подписи. */
+
+.table--assets .table__row {
+  grid-template-columns: minmax(110px, 0.55fr) 1fr 1fr;
+  gap: 26px;
+}
+
+.table--assets .table__row--head {
+  gap: 26px;
+}
+
+.table--assets .table__cell--loss { color: var(--muted); }
+
+.table--assets .table__cell--gain { color: var(--text); }
+
+/* Подписи колонок включаются только там, где сама шапка таблицы скрыта,
+   иначе на телефоне два абзаца без маркировки не отличить друг от друга. */
+
+.table--assets .table__row span[data-label]::before {
+  content: attr(data-label);
+  display: none;
+  margin-bottom: 5px;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 600;
 }
 
 /* ---------- Скорость · сила · выносливость ---------- */
@@ -2254,15 +2286,15 @@ button { font: inherit; cursor: pointer; }
   color: var(--text);
 }
 
-/* ---------- Инвестиции в здоровье ---------- */
+/* ---------- Статьи актива и баланс ---------- */
 
-.systems {
+.assets {
   margin-top: clamp(40px, 4.6vw, 60px);
   padding-top: clamp(32px, 3.6vw, 46px);
   border-top: 1px solid var(--line);
 }
 
-.systems__label {
+.assets__label {
   margin: 0 0 22px;
   font-size: 11px;
   letter-spacing: 0.22em;
@@ -2271,24 +2303,24 @@ button { font: inherit; cursor: pointer; }
   font-weight: 600;
 }
 
-.systems__grid {
+.assets__grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1px;
   background: var(--line);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
-.systems__item {
+.assets__item {
   background: var(--paper);
   padding: 26px 28px;
   transition: background 0.3s;
 }
 
-.systems__item:hover { background: #fff; }
+.assets__item:hover { background: #fff; }
 
-.systems__item h4 {
+.assets__item h4 {
   margin: 0 0 6px;
   font-family: var(--serif);
   font-weight: 400;
@@ -2297,14 +2329,14 @@ button { font: inherit; cursor: pointer; }
   color: var(--ink);
 }
 
-.systems__body {
+.assets__body {
   margin: 0 0 16px;
   font-size: 15px;
   line-height: 1.65;
   color: var(--text);
 }
 
-.systems__biz {
+.assets__biz {
   padding-top: 14px;
   border-top: 1px solid var(--line);
   font-size: 14.5px;
@@ -2312,7 +2344,7 @@ button { font: inherit; cursor: pointer; }
   color: var(--muted);
 }
 
-.systems__biz strong {
+.assets__biz strong {
   display: block;
   margin-bottom: 4px;
   font-size: 11px;
@@ -2322,7 +2354,7 @@ button { font: inherit; cursor: pointer; }
   font-weight: 600;
 }
 
-.systems__foot {
+.assets__foot {
   margin: clamp(24px, 3vw, 36px) 0 0;
   padding-top: 20px;
   border-top: 1px solid var(--line);
@@ -2332,16 +2364,16 @@ button { font: inherit; cursor: pointer; }
   max-width: 760px;
 }
 
-.invest {
+.balance {
   margin-top: clamp(44px, 5vw, 68px);
   padding: clamp(30px, 3.6vw, 54px);
   background: var(--ink);
   color: #d8dae0;
 }
 
-.invest__head { max-width: 760px; }
+.balance__head { max-width: 760px; }
 
-.invest__title {
+.balance__title {
   margin: 0;
   font-family: var(--serif);
   font-weight: 400;
@@ -2350,14 +2382,14 @@ button { font: inherit; cursor: pointer; }
   color: #fff;
 }
 
-.invest__lead {
+.balance__lead {
   margin: 18px 0 0;
   font-size: 16px;
   line-height: 1.65;
   color: var(--brass-l);
 }
 
-.invest__grid {
+.balance__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1px;
@@ -2365,12 +2397,12 @@ button { font: inherit; cursor: pointer; }
   background: var(--line-l);
 }
 
-.invest__item {
+.balance__item {
   background: var(--ink);
   padding: 24px 26px 28px;
 }
 
-.invest__when {
+.balance__col {
   display: block;
   font-size: 10.5px;
   letter-spacing: 0.2em;
@@ -2380,7 +2412,7 @@ button { font: inherit; cursor: pointer; }
   margin-bottom: 12px;
 }
 
-.invest__item h4 {
+.balance__item h4 {
   margin: 0 0 12px;
   font-family: var(--serif);
   font-weight: 400;
@@ -2389,14 +2421,14 @@ button { font: inherit; cursor: pointer; }
   color: #fff;
 }
 
-.invest__item p {
+.balance__item p {
   margin: 0;
   font-size: 14.5px;
   line-height: 1.6;
   color: var(--muted-l);
 }
 
-.invest__foot {
+.balance__foot {
   margin: clamp(26px, 3vw, 36px) 0 0;
   padding-top: 20px;
   border-top: 1px solid var(--line-l);
@@ -2775,6 +2807,13 @@ button { font: inherit; cursor: pointer; }
     font-weight: 600;
   }
   .creed__cols { grid-template-columns: 1fr; gap: 22px; }
+
+  /* Шапка трёхколоночной таблицы не совмещается с двухколоночной сеткой,
+     поэтому подписи колонок переезжают внутрь ячеек. */
+  .table--assets .table__row { grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+  .table--assets .table__row span:first-child { grid-column: 1 / -1; }
+  .table--assets .table__row--head { display: none; }
+  .table--assets .table__row span[data-label]::before { display: block; }
   .nav {
     position: fixed;
     inset: 0 0 auto 0;
@@ -2838,8 +2877,8 @@ button { font: inherit; cursor: pointer; }
   .safety { margin-top: 34px; }
   .scen { grid-template-columns: 1fr; }
   .schools__grid { grid-template-columns: 1fr 1fr; }
-  .systems__grid { grid-template-columns: 1fr; }
-  .invest__grid { grid-template-columns: 1fr; }
+  .assets__grid { grid-template-columns: 1fr; }
+  .balance__grid { grid-template-columns: 1fr; }
   .lessons__row { grid-template-columns: 56px 1fr; gap: 18px; }
   .lessons__ask { margin-top: 34px; }
   .result__close { margin-top: 34px; }
@@ -2870,6 +2909,7 @@ button { font: inherit; cursor: pointer; }
 
   .table__row { grid-template-columns: 1fr; gap: 6px; padding: 16px 0; }
   .table__row--head { display: none; }
+  .table--assets .table__row { grid-template-columns: 1fr; }
 
   .audit { padding: 26px 22px; }
   .audit__row { padding: 16px 0; }
@@ -2889,7 +2929,7 @@ button { font: inherit; cursor: pointer; }
   .reasons__item { padding: 20px 22px; }
 
   .schools__grid { grid-template-columns: 1fr; }
-  .invest { padding: 28px 22px; }
+  .balance { padding: 28px 22px; }
   .schools__item { padding: 20px 22px; }
 
   .week__grid { grid-template-columns: 1fr; }
@@ -2897,7 +2937,7 @@ button { font: inherit; cursor: pointer; }
 
 
   .quality { padding: 24px 22px; }
-  .systems__item { padding: 22px 22px; }
+  .assets__item { padding: 22px 22px; }
   .goal { padding: 28px 22px; }
   .goal__col { padding: 20px 0; }
 
