@@ -2851,6 +2851,7 @@ button { font: inherit; cursor: pointer; }
   .footer__nav a { display: block; padding: 11px 0; }
   .footer__bottom a { display: inline-block; padding: 10px 0; }
   .footer__credits a { display: inline-block; padding: 8px 0; }
+  .brand { min-height: 44px; }
 
   .safety { margin-top: 34px; }
   .scen { grid-template-columns: 1fr; }
