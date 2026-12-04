@@ -9,8 +9,11 @@
   --brass: #b8925a;
   --brass-l: #d0ac74;
   --text: #2a2c33;
-  --muted: #6b6f7a;
+  --muted: #616571;
   --muted-l: #9aa0ab;
+  /* Латунь как текст на бумаге даёт 2.5:1, поэтому для надписей на
+     светлом фоне есть затемнённый вариант. */
+  --brass-d: #7a5c2b;
   --line: rgba(20, 21, 26, 0.12);
   --line-l: rgba(255, 255, 255, 0.12);
   --wrap: 1220px;
@@ -59,7 +62,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
   margin: 0 0 22px;
 }
@@ -172,13 +175,7 @@ button { font: inherit; cursor: pointer; }
   font-weight: 500;
 }
 
-.brand__sub {
-  font-size: 9px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.5);
-  margin-top: 5px;
-}
+.brand__sub { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.5); margin-top: 5px; }
 
 .nav {
   display: flex;
@@ -207,7 +204,7 @@ button { font: inherit; cursor: pointer; }
 
 .nav__cta:hover {
   background: var(--brass);
-  color: #fff !important;
+  color: var(--ink) !important;
   border-color: var(--brass);
 }
 
@@ -355,7 +352,7 @@ button { font: inherit; cursor: pointer; }
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.55);
   font-size: 10px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -392,7 +389,7 @@ button { font: inherit; cursor: pointer; }
 
 .btn--brass {
   background: var(--brass);
-  color: #fff;
+  color: var(--ink);
   border-color: var(--brass);
 }
 
@@ -426,7 +423,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
   margin: 0 0 26px;
   padding-bottom: 14px;
@@ -497,10 +494,13 @@ button { font: inherit; cursor: pointer; }
   display: block;
   font-family: var(--serif);
   font-size: 15px;
-  color: var(--brass);
+  color: var(--brass-d);
   letter-spacing: 0.1em;
   margin-bottom: 22px;
 }
+
+/* На чёрной карточке затемнённая латунь тонет, там нужен светлый вариант. */
+.card--dark .card__num { color: var(--brass-l); }
 
 .card h3 {
   font-family: var(--serif);
@@ -560,14 +560,14 @@ button { font: inherit; cursor: pointer; }
   font-size: 10.5px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
 .table__row--head span {
   font-family: var(--sans) !important;
   font-size: 10.5px !important;
-  color: var(--brass) !important;
+  color: var(--brass-d) !important;
   letter-spacing: 0.2em;
 }
 
@@ -599,7 +599,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 10.5px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -634,7 +634,7 @@ button { font: inherit; cursor: pointer; }
   font-family: var(--serif);
   font-size: 30px;
   line-height: 1;
-  color: var(--brass);
+  color: var(--brass-d);
   margin-bottom: 14px;
 }
 
@@ -672,7 +672,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -720,7 +720,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-l);
   font-weight: 600;
 }
 
@@ -785,6 +785,10 @@ button { font: inherit; cursor: pointer; }
 .table--dark .table__row span:first-child { color: #fff; }
 
 .table--dark .table__row span:last-child { color: var(--brass-l); }
+
+/* Подписи колонок наследуют затемнённую латунь из базового правила,
+   а на чернильном фоне она не читается. */
+.table--dark .table__row--head span { color: var(--brass-l) !important; }
 
 .versus {
   display: grid;
@@ -894,7 +898,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 12px !important;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--brass) !important;
+  color: var(--brass-d) !important;
   font-weight: 600;
   padding-top: 18px;
   border-top: 1px solid var(--line);
@@ -948,7 +952,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 10.5px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-l);
   font-weight: 600;
   margin-bottom: 12px;
 }
@@ -990,7 +994,7 @@ button { font: inherit; cursor: pointer; }
 .steps__num {
   font-family: var(--serif);
   font-size: 15px;
-  color: var(--brass);
+  color: var(--brass-d);
   letter-spacing: 0.12em;
   padding-top: 6px;
 }
@@ -1008,7 +1012,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--muted-l);
+  color: var(--muted);
   margin: 0 0 16px;
 }
 
@@ -1053,7 +1057,7 @@ button { font: inherit; cursor: pointer; }
   text-decoration-thickness: 1px;
 }
 
-.method__foot a:hover { color: var(--brass); }
+.method__foot a:hover { color: var(--brass-d); }
 
 /* «Уроки длинной дистанции» — бывший отдельный блок, вшит в метод */
 .method__lessons {
@@ -1113,7 +1117,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 10.5px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -1131,7 +1135,7 @@ button { font: inherit; cursor: pointer; }
   font-size: clamp(38px, 4vw, 52px);
   line-height: 1;
   margin: 0 0 12px;
-  color: var(--brass);
+  color: var(--brass-d);
 }
 
 .oneshot__term {
@@ -1176,7 +1180,7 @@ button { font: inherit; cursor: pointer; }
   top: -11px;
   left: clamp(28px, 3vw, 40px);
   background: var(--brass);
-  color: #fff;
+  color: var(--ink);
   font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -1201,8 +1205,11 @@ button { font: inherit; cursor: pointer; }
   font-size: clamp(32px, 3.4vw, 44px);
   line-height: 1;
   margin: 0 0 8px;
-  color: var(--brass);
+  color: var(--brass-d);
 }
+
+/* Сумма в выделенной карточке лежит на чернильном фоне. */
+.price--feature .price__sum { color: var(--brass-l); }
 
 .price__term {
   font-size: 13px;
@@ -1242,7 +1249,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   margin: 0 0 14px;
   font-weight: 600;
 }
@@ -1304,7 +1311,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--muted-l);
+  color: var(--muted);
   margin: 16px 0 0;
 }
 
@@ -1332,7 +1339,7 @@ button { font: inherit; cursor: pointer; }
 .about__facts dt {
   font-family: var(--serif);
   font-size: 30px;
-  color: var(--brass);
+  color: var(--brass-d);
   line-height: 1;
   margin-bottom: 8px;
 }
@@ -1403,7 +1410,7 @@ button { font: inherit; cursor: pointer; }
   transition: color 0.2s;
 }
 
-.faq__q:hover { color: var(--brass); }
+.faq__q:hover { color: var(--brass-d); }
 
 .faq__q i {
   position: absolute;
@@ -1602,7 +1609,7 @@ button { font: inherit; cursor: pointer; }
 
 .form__hint {
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.32);
+  color: rgba(255, 255, 255, 0.52);
   margin: 16px 0 0;
   line-height: 1.5;
 }
@@ -1717,7 +1724,7 @@ button { font: inherit; cursor: pointer; }
   gap: 20px;
   padding-top: 26px;
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.32);
+  color: rgba(255, 255, 255, 0.52);
   flex-wrap: wrap;
 }
 
@@ -1729,11 +1736,11 @@ button { font: inherit; cursor: pointer; }
   margin: 16px 0 0;
   font-size: 11.5px;
   line-height: 1.7;
-  color: rgba(255, 255, 255, 0.26);
+  color: rgba(255, 255, 255, 0.5);
   max-width: 760px;
 }
 
-.footer__credits a { color: rgba(255, 255, 255, 0.4); text-decoration: underline; text-underline-offset: 2px; }
+.footer__credits a { color: rgba(255, 255, 255, 0.6); text-decoration: underline; text-underline-offset: 2px; }
 .footer__credits a:hover { color: var(--brass-l); }
 
 /* ---------- Правовые страницы ---------- */
@@ -1768,14 +1775,7 @@ button { font: inherit; cursor: pointer; }
 
 .legal__body { max-width: 760px; }
 
-.legal__date {
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--brass);
-  font-weight: 600;
-  margin: 0 0 26px;
-}
+.legal__date { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass-d); font-weight: 600; margin: 0 0 26px; }
 
 .legal h1 {
   font-family: var(--serif);
@@ -1811,7 +1811,7 @@ button { font: inherit; cursor: pointer; }
 .legal li { margin-bottom: 8px; }
 
 .legal a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-.legal a:hover { color: var(--brass); }
+.legal a:hover { color: var(--brass-d); }
 
 .legal__note {
   border-left: 2px solid var(--brass);
@@ -2075,7 +2075,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -2110,7 +2110,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -2220,7 +2220,7 @@ button { font: inherit; cursor: pointer; }
   font-family: var(--serif);
   font-size: clamp(22px, 2.2vw, 30px);
   line-height: 1;
-  color: var(--brass);
+  color: var(--brass-d);
   padding-top: 4px;
 }
 
@@ -2255,7 +2255,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -2268,7 +2268,7 @@ button { font: inherit; cursor: pointer; }
 
 .ask__list li { margin-bottom: 10px; }
 
-.ask__list li::marker { color: var(--brass); font-weight: 600; }
+.ask__list li::marker { color: var(--brass-d); font-weight: 600; }
 
 .lessons__note {
   margin: 22px 0 0;
@@ -2326,14 +2326,7 @@ button { font: inherit; cursor: pointer; }
   border-top: 1px solid var(--line);
 }
 
-.assets__label {
-  margin: 0 0 22px;
-  font-size: 11px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--brass);
-  font-weight: 600;
-}
+.assets__label { margin: 0 0 22px; font-family: var(--sans); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass-d); font-weight: 600; }
 
 .assets__grid {
   display: grid;
@@ -2382,7 +2375,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -2524,7 +2517,7 @@ button { font: inherit; cursor: pointer; }
   font-size: 11px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
   font-weight: 600;
 }
 
@@ -2648,7 +2641,7 @@ button { font: inherit; cursor: pointer; }
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--brass-d);
 }
 
 .credo__text {
@@ -2849,6 +2842,15 @@ button { font: inherit; cursor: pointer; }
 
   .hero__stats { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
   .hero__scroll { display: none; }
+
+  /* На планшете и телефоне ссылки контактов и футера — основные цели
+     нажатия, а не декоративный текст, поэтому их зона увеличена
+     примерно до 44 px. */
+  .contact__list a { display: block; padding: 11px 0; }
+  .footer__contacts a { padding: 11px 0; }
+  .footer__nav a { display: block; padding: 11px 0; }
+  .footer__bottom a { display: inline-block; padding: 10px 0; }
+  .footer__credits a { display: inline-block; padding: 8px 0; }
 
   .safety { margin-top: 34px; }
   .scen { grid-template-columns: 1fr; }
