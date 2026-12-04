@@ -1837,11 +1837,11 @@ button { font: inherit; cursor: pointer; }
   html { scroll-behavior: auto; }
 }
 
-/* ---------- Hero: обещание и принцип ---------- */
+/* ---------- Hero: философия и концепция ---------- */
 
-.hero__promise {
+.hero__philosophy {
   max-width: 560px;
-  margin: 0 0 20px;
+  margin: 0 0 22px;
   font-family: var(--serif);
   font-size: clamp(17px, 1.7vw, 22px);
   line-height: 1.45;
@@ -1850,13 +1850,13 @@ button { font: inherit; cursor: pointer; }
   border-left: 2px solid var(--brass);
 }
 
-.hero__tagline {
+.hero__concept {
   max-width: 560px;
   margin: 0 0 38px;
-  font-size: 12.5px;
-  line-height: 1.6;
-  letter-spacing: 0.02em;
-  color: rgba(255, 255, 255, 0.5);
+  font-size: 13.5px;
+  line-height: 1.62;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.6);
 }
 
 /* ---------- Безопасность входа ---------- */
