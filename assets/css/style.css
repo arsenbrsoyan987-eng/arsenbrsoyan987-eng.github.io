@@ -45,6 +45,15 @@ button { font: inherit; cursor: pointer; }
 
 ::selection { background: var(--brass); color: #fff; }
 
+/* Индикатор фокуса с клавиатуры: светлое кольцо и тёмная обводка.
+   Такой набор заметен и на бумаге, и на чернильной секции, и поверх
+   фотографии в первом экране, где браузерный контур теряется. */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(244, 241, 234, 0.95);
+}
+
 .skip {
   position: absolute;
   left: -9999px;
@@ -1584,7 +1593,8 @@ button { font: inherit; cursor: pointer; }
 .form__field input:focus,
 .form__field select:focus,
 .form__field textarea:focus {
-  outline: none;
+  /* Кольцо фокуса даёт общее правило :focus-visible, здесь только
+     подсветка нижней линии поля. */
   border-bottom-color: var(--brass);
 }
 
