@@ -770,6 +770,7 @@ select:focus-visible {
 }
 .diag__item h3 { font-size: 16px; margin-bottom: 8px; letter-spacing: .015em; }
 .diag__item p { font-size: 13.5px; color: var(--muted); }
+.diag__item--wide { grid-column: span 2; }
 
 .diag__cta {
   background: var(--panel-2);
@@ -1484,6 +1485,7 @@ select:focus-visible {
   .form .btn, .price__foot .btn { white-space: normal; }
   .btn { padding: 15px 20px; font-size: 12px; letter-spacing: .1em; }
   .diag__list { grid-template-columns: 1fr; }
+  .diag__item--wide { grid-column: auto; }
   .grid-2 { grid-template-columns: 1fr; }
   .footer__inner { grid-template-columns: 1fr; }
   .price { padding: 28px 22px 26px; }
