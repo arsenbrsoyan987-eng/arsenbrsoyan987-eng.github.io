@@ -739,6 +739,16 @@ select:focus-visible {
 
 /* ────────────────────────────────────────── диагностика */
 
+.diag__lead {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--text);
+  max-width: 78ch;
+  margin: -12px 0 clamp(28px, 3.5vw, 44px);
+  padding-left: 22px;
+  border-left: 2px solid var(--ice);
+}
+
 .diag {
   display: grid;
   grid-template-columns: 1.35fr 1fr;
@@ -770,6 +780,7 @@ select:focus-visible {
 }
 .diag__item h3 { font-size: 16px; margin-bottom: 8px; letter-spacing: .015em; }
 .diag__item p { font-size: 13.5px; color: var(--muted); }
+.diag__item--plain p { color: #c6d1d6; font-size: 14px; line-height: 1.6; }
 .diag__item--wide { grid-column: span 2; }
 
 .diag__cta {
