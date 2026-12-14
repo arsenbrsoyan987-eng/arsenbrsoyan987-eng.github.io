@@ -875,6 +875,35 @@ select:focus-visible {
   gap: 22px;
 }
 
+.prices--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.prices--four .price { padding: 30px 24px 26px; }
+.prices--four .price h3 { font-size: clamp(19px, 1.5vw, 23px); line-height: 1.15; }
+.prices--four .price header { margin-bottom: 22px; padding-bottom: 20px; }
+.prices--four .check li { font-size: 13px; margin-bottom: 9px; }
+.prices--four .price__sum { font-size: 24px; }
+.prices--four .price__sum--text { font-size: 15px; }
+.prices--four .price__foot {
+  margin-top: auto;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+.prices--four .price__foot .btn { width: 100%; text-align: center; }
+.prices--four .price__tag { right: 16px; font-size: 9px; letter-spacing: .12em; padding: 5px 9px; }
+
+.price__note {
+  margin: 12px 0 0;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  text-align: center;
+}
+
 .price {
   background: var(--panel);
   border: 1px solid var(--line-soft);
@@ -1346,6 +1375,7 @@ select:focus-visible {
   .diag__cta { position: static; }
   .coach { grid-template-columns: 1fr; }
   .coach__photo img { aspect-ratio: 16 / 10; }
+  .prices--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer__inner { grid-template-columns: 1fr 1fr; gap: 32px; }
 
   .nav {
@@ -1407,7 +1437,7 @@ select:focus-visible {
   .goal__media { height: 280px; min-height: 0; }
   .goal__media::after { background: linear-gradient(180deg, transparent 40%, rgba(17, 22, 26, .95) 100%); }
 
-  .prices { grid-template-columns: 1fr; }
+  .prices, .prices--four { grid-template-columns: 1fr; }
   .form-wrap { grid-template-columns: 1fr; }
 
   .health__layout { grid-template-columns: 1fr; gap: 30px; }
