@@ -1605,7 +1605,7 @@ select:focus-visible {
 .lesson p { font-size: 14px; line-height: 1.7; color: var(--muted); }
 
 .questions-block {
-  margin-top: clamp(30px, 4vw, 48px);
+  margin-top: 0;
   padding: 32px 34px 34px;
   background: var(--panel-2);
   border: 1px solid var(--line-soft);
