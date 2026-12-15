@@ -782,6 +782,8 @@ select:focus-visible {
 
 .deficits p:last-child { margin-bottom: 0; color: #c6d1d6; }
 
+.who .deficits { margin: clamp(24px, 3vw, 34px) 0 0; }
+
 .diag__list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
