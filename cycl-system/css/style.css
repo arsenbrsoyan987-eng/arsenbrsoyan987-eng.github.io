@@ -756,6 +756,32 @@ select:focus-visible {
   align-items: start;
 }
 
+.deficits {
+  max-width: 82ch;
+  margin: 0 0 clamp(30px, 4vw, 48px);
+  padding: 32px 34px 34px;
+  background: var(--panel-2);
+  border: 1px solid var(--line-soft);
+  border-left: 2px solid var(--ice);
+  border-radius: var(--r);
+}
+
+.deficits h3 {
+  font-family: var(--ff-head);
+  font-size: clamp(20px, 2vw, 26px);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin-bottom: 18px;
+}
+
+.deficits p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+.deficits p:last-child { margin-bottom: 0; color: #c6d1d6; }
+
 .diag__list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
