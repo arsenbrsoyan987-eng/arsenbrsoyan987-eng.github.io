@@ -1426,6 +1426,269 @@ select:focus-visible {
   padding: 0 0 30px;
 }
 
+
+/* ──────────────────────────────────────── пять шагов */
+
+.stages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: clamp(16px, 2.4vw, 36px);
+  padding: 30px 0 32px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.stage__num {
+  font-family: var(--ff-head);
+  font-size: 44px;
+  font-weight: 300;
+  line-height: 1;
+  color: rgba(255, 255, 255, .14);
+  transition: color .3s;
+}
+
+.stage:hover .stage__num { color: var(--ice); }
+
+.stage h3 {
+  font-size: 21px;
+  letter-spacing: .02em;
+  margin-bottom: 6px;
+}
+
+.stage__meta {
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin-bottom: 14px;
+}
+
+.stage p:not(.stage__meta) {
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--muted);
+  max-width: 82ch;
+}
+
+.stages__foot {
+  margin: clamp(26px, 3vw, 38px) 0 0;
+  padding-left: 22px;
+  border-left: 2px solid var(--ice);
+  font-size: 15px;
+  line-height: 1.7;
+  color: #c6d1d6;
+  max-width: 82ch;
+}
+
+/* ──────────────────────────────────────── метод */
+
+.method {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line-soft);
+  border: 1px solid var(--line-soft);
+}
+
+.method__card {
+  background: var(--bg-deep);
+  padding: 28px 26px 30px;
+  transition: background .3s;
+}
+
+.method__card:hover { background: var(--panel); }
+
+.method__card h3 {
+  font-size: 18px;
+  letter-spacing: .02em;
+  margin-bottom: 6px;
+}
+
+.method__card span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ice);
+  margin-bottom: 14px;
+}
+
+.method__card p {
+  font-size: 14px;
+  line-height: 1.68;
+  color: var(--muted);
+}
+
+.method__note {
+  margin: clamp(26px, 3vw, 38px) 0 0;
+  padding-left: 22px;
+  border-left: 2px solid var(--ice);
+  font-size: 16px;
+  line-height: 1.7;
+  color: #c6d1d6;
+  max-width: 82ch;
+}
+
+/* ──────────────────────────────────────── уроки дистанции */
+
+.lessons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line-soft);
+  border: 1px solid var(--line-soft);
+}
+
+.lesson {
+  background: var(--bg-dark);
+  padding: 30px 28px 32px;
+  transition: background .3s;
+}
+
+.lesson:hover { background: var(--panel); }
+
+.lesson span {
+  font-family: var(--ff-head);
+  font-size: 11px;
+  letter-spacing: .2em;
+  color: var(--ice);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.lessons .lesson:last-child { grid-column: span 2; }
+
+.lesson h3 { font-size: 18px; margin-bottom: 10px; letter-spacing: .02em; }
+.lesson p { font-size: 14px; line-height: 1.7; color: var(--muted); }
+
+.questions-block {
+  margin-top: clamp(30px, 4vw, 48px);
+  padding: 32px 34px 34px;
+  background: var(--panel-2);
+  border: 1px solid var(--line-soft);
+  border-left: 2px solid var(--ice);
+  border-radius: var(--r);
+}
+
+.questions-block__title {
+  font-family: var(--ff-head);
+  font-size: clamp(20px, 2vw, 26px);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin-bottom: 20px;
+}
+
+.questions {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+}
+
+.questions li {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.questions span {
+  font-family: var(--ff-head);
+  font-size: 11px;
+  letter-spacing: .16em;
+  color: var(--muted-2);
+  flex: 0 0 24px;
+}
+
+.questions-block__note {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  max-width: 78ch;
+}
+
+/* ──────────────────────────────────────── характер */
+
+.char { max-width: 860px; }
+
+.char p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--muted);
+  max-width: 74ch;
+}
+
+.char__title {
+  font-family: var(--ff-head);
+  font-size: clamp(20px, 2vw, 26px);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin: clamp(32px, 4vw, 44px) 0 16px;
+}
+
+.pull {
+  margin: clamp(30px, 4vw, 44px) 0;
+  padding: 4px 0 4px 24px;
+  border-left: 2px solid rgba(159, 232, 255, .5);
+  max-width: 70ch;
+}
+
+.pull p {
+  font-family: var(--ff-head);
+  font-weight: 500;
+  font-size: clamp(18px, 1.9vw, 24px);
+  line-height: 1.32;
+  text-transform: uppercase;
+  letter-spacing: .01em;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.pull cite {
+  font-style: normal;
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.char__final {
+  margin-top: clamp(28px, 3.5vw, 40px);
+  padding-top: 24px;
+  border-top: 1px solid var(--line-soft);
+  color: #c6d1d6 !important;
+}
+
+@media (max-width: 1080px) {
+  .method { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .stage { grid-template-columns: 1fr; gap: 12px; padding: 26px 0 28px; }
+  .stage__num { font-size: 34px; }
+  .lessons { grid-template-columns: 1fr; }
+  .lessons .lesson:last-child { grid-column: auto; }
+  .method { grid-template-columns: 1fr; }
+  .questions-block { padding: 26px 22px 28px; }
+}
+
+@media (max-width: 620px) {
+  .stage h3 { font-size: 19px; }
+  .stage p:not(.stage__meta) { font-size: 14.5px; }
+  .stages__foot, .method__note { font-size: 14.5px; padding-left: 16px; }
+  .pull { padding-left: 16px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
   .hero__bg img { animation: none; }
