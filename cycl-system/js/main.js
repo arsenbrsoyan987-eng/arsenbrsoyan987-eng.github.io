@@ -104,7 +104,7 @@
 
     setTimeout(() => {
       ok.hidden = true;
-      form.querySelector('button[type="submit"]').textContent = 'Записаться на диагностику';
+      form.querySelector('button[type="submit"]').textContent = 'Отправить заявку';
     }, 6000);
   });
 
