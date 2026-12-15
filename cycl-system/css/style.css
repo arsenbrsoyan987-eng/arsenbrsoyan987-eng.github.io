@@ -927,13 +927,11 @@ select:focus-visible {
   color: #c2ced4;
 }
 .prices--four .check--dense li::before { top: 8px; width: 8px; height: 4px; }
-.prices--four .price__lead {
+.prices--four .price__sub {
   font-size: 12px;
   line-height: 1.55;
   color: #c2ced4;
-  margin: 0 0 16px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--line-soft);
+  margin: 10px 0 0;
 }
 .prices--four .price__sum { font-size: 24px; }
 .prices--four .price__sum--text { font-size: 15px; }
