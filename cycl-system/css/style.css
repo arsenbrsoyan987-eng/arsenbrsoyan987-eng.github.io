@@ -784,6 +784,10 @@ select:focus-visible {
 
 .who .deficits { margin: clamp(24px, 3vw, 34px) 0 0; }
 
+.who .char { margin: clamp(40px, 5vw, 64px) 0 0; }
+
+.who .char .section__head { margin-bottom: clamp(24px, 3vw, 36px); }
+
 .diag__list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
