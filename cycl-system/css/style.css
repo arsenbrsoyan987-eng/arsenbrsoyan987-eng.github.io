@@ -919,6 +919,14 @@ select:focus-visible {
 .prices--four .price h3 { font-size: clamp(19px, 1.5vw, 23px); line-height: 1.15; }
 .prices--four .price header { margin-bottom: 22px; padding-bottom: 20px; }
 .prices--four .check li { font-size: 13px; margin-bottom: 9px; }
+.prices--four .check--dense li {
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 11px;
+  padding-left: 20px;
+  color: #c2ced4;
+}
+.prices--four .check--dense li::before { top: 8px; width: 8px; height: 4px; }
 .prices--four .price__sum { font-size: 24px; }
 .prices--four .price__sum--text { font-size: 15px; }
 .prices--four .price__foot {
