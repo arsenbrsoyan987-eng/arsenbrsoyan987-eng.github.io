@@ -2323,7 +2323,11 @@ body.modal-open { overflow: hidden; }
   background: #0c1215;
   border: 1px solid rgba(255, 255, 255, .08);
   border-radius: 20px;
-  padding: 24px 22px 26px;
+  padding: 26px 22px 28px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   transition: background .3s ease, border-color .3s ease;
 }
 
@@ -2338,11 +2342,10 @@ body.modal-open { overflow: hidden; }
   font-size: 11px;
   letter-spacing: .2em;
   color: var(--ice);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
-.benefit h3 { font-size: 16px; margin-bottom: 8px; letter-spacing: -.01em; }
-.benefit p { font-size: 13.5px; line-height: 1.55; color: var(--muted); }
+.benefit h3 { font-size: 17px; margin-bottom: 0; letter-spacing: -.01em; }
 
 @media (max-width: 1080px) {
   .benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
