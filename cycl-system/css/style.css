@@ -564,16 +564,16 @@ select:focus-visible {
 .slogan__text em { font-style: normal; color: var(--ice); }
 .slogan__text span {
   display: block;
-  margin-top: clamp(18px, 2.2vw, 30px);
+  margin-top: clamp(20px, 2.4vw, 34px);
   font-family: var(--ff-body);
-  font-weight: 400;
-  font-size: clamp(15px, 1.35vw, 19px);
-  line-height: 1.6;
+  font-size: clamp(16px, 1.5vw, 21px);
+  line-height: 1.55;
   letter-spacing: 0;
   text-transform: none;
   color: var(--muted);
-  max-width: 52ch;
+  max-width: 56ch;
 }
+.slogan__text span em { color: var(--ice); }
 
 .who__needs {
   list-style: none;
