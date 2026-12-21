@@ -334,7 +334,7 @@
 
       <div class="goals">
 
-        <article class="goal" data-accent="ice">
+        <article class="goal" data-accent="ice" data-goal="ski">
           <div class="goal__media"><img src="assets/ski.svg" alt="Лыжные гонки — заснеженный лес и лыжня" loading="lazy" decoding="async"></div>
           <div class="goal__body">
             <span class="goal__num">01</span>
@@ -348,11 +348,11 @@
               <span>Результат</span> Стабильный сезон без провалов, контроль пульсовых зон,
               уверенная техника и личный результат на целевой гонке.
             </p>
-            <a class="goal__link" href="#diagnostics">Подробнее ↗</a>
+            <button class="goal__link" type="button">Подробнее ↗</button>
           </div>
         </article>
 
-        <article class="goal" data-accent="water">
+        <article class="goal" data-accent="water" data-goal="tri">
           <div class="goal__media"><img src="assets/tri.svg" alt="Триатлон — вода и линия горизонта" loading="lazy" decoding="async"></div>
           <div class="goal__body">
             <span class="goal__num">02</span>
@@ -366,11 +366,11 @@
               <span>Результат</span> Готовность пройти дистанцию ровно, без «пешеходной» части,
               с запасом на беговом отрезке.
             </p>
-            <a class="goal__link" href="#diagnostics">Подробнее ↗</a>
+            <button class="goal__link" type="button">Подробнее ↗</button>
           </div>
         </article>
 
-        <article class="goal" data-accent="sun">
+        <article class="goal" data-accent="sun" data-goal="bike">
           <div class="goal__media"><img src="assets/bike.svg" alt="Велоспорт — серпантин дороги в холмах" loading="lazy" decoding="async"></div>
           <div class="goal__body">
             <span class="goal__num">03</span>
@@ -384,11 +384,11 @@
               <span>Результат</span> Рост пороговой мощности, способность держать темп на длинной
               дистанции и комфорт в седле на четвёртом часу.
             </p>
-            <a class="goal__link" href="#diagnostics">Подробнее ↗</a>
+            <button class="goal__link" type="button">Подробнее ↗</button>
           </div>
         </article>
 
-        <article class="goal" data-accent="dawn">
+        <article class="goal" data-accent="dawn" data-goal="longevity">
           <div class="goal__media"><img src="assets/longevity.svg" alt="Активное долголетие — рассвет над полем" loading="lazy" decoding="async"></div>
           <div class="goal__body">
             <span class="goal__num">04</span>
@@ -402,7 +402,7 @@
               <span>Результат</span> Больше энергии в обычном дне, здоровое сердце, устойчивый вес
               и способность проходить длинные дистанции без страха.
             </p>
-            <a class="goal__link" href="#diagnostics">Подробнее ↗</a>
+            <button class="goal__link" type="button">Подробнее ↗</button>
           </div>
         </article>
 
@@ -1016,6 +1016,69 @@
     <span>Сделано для тех, кто двигается долго.</span>
   </div>
 </footer>
+
+<div class="modal" id="goalModal" hidden>
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="goalModalTitle">
+    <button class="modal__close" type="button" aria-label="Закрыть" data-modal-close>
+      <span></span><span></span>
+    </button>
+
+    <p class="eyebrow">Цикл Система / направление</p>
+    <h2 class="modal__title" id="goalModalTitle">Направление</h2>
+    <p class="modal__sub" id="goalModalSub"></p>
+
+    <div class="modal__block">
+      <h3>Диагностическая сессия</h3>
+      <p>
+        Наше знакомство начинается с диагностической сессии. На ней мы рассматриваем и разбираем
+        всё, что в неё входит:
+      </p>
+      <ul class="check">
+        <li>Сбор анамнеза</li>
+        <li>Выявление дефицитов</li>
+        <li>Тестирование выносливости</li>
+        <li>Анализ техники — исходя из ваших запросов и времени года: лыжи, велосипед или бег</li>
+        <li>Выявление сильных сторон и зон роста</li>
+      </ul>
+    </div>
+
+    <div class="modal__block" id="goalModalDiag">
+      <h3>После неё — диагностика</h3>
+      <p>
+        После диагностической сессии я предлагаю пройти диагностику. Это сухие цифры, которые
+        покажут нам картину от старта до финиша: было — стало. Результат вы увидите по истечении
+        двух недель сопровождения тренировочных сессий.
+      </p>
+      <ul class="check check--dense">
+        <li>Выявление мышечных дисбалансов</li>
+        <li>Скоростно-силовая подготовленность: прыжковые тесты на тензометрической платформе</li>
+        <li>Признаки перетренированности и функционального переутомления</li>
+        <li>Восстановление после тренировочных нагрузок</li>
+        <li>Работа сердечно-сосудистой системы при физической нагрузке</li>
+        <li>Компонентный состав тела. Калиперометрия</li>
+        <li>Показатель МПК (максимального потребления кислорода, VO₂max)</li>
+        <li>Индивидуальные пульсовые и скоростные тренировочные зоны</li>
+        <li>Динамика накопления лактата и лактатные пороги (LT1 и LT2). Порог анаэробного обмена (ПАНО)</li>
+      </ul>
+    </div>
+
+    <div class="modal__block" id="goalModalNoDiag" hidden>
+      <h3>Можно обойтись и без диагностики</h3>
+      <p>
+        В этом направлении мы можем обойтись и без диагностики. Результат будет налицо,
+        и вы увидите его по истечении двух недель персональных тренировочных сессий.
+      </p>
+    </div>
+
+    <div class="modal__block modal__block--result">
+      <div class="modal__result" id="goalModalResult"></div>
+      <div class="modal__foot">
+        <a class="btn btn--solid" href="#form" id="goalModalCta" data-modal-close>Оставить заявку</a>
+      </div>
+    </div>
+  </div>
+</div>
 
 <script src="js/main.js"></script>
 </body>

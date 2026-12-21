@@ -124,4 +124,90 @@
     if (d.length > 8) out += ' ' + d.slice(8, 10);
     phoneInput.value = out;
   });
+
+  /* ── окно направления ─────────────────────────────────── */
+  const modal = document.getElementById('goalModal');
+
+  if (modal) {
+    const mTitle = document.getElementById('goalModalTitle');
+    const mSub = document.getElementById('goalModalSub');
+    const mResult = document.getElementById('goalModalResult');
+    const mDiag = document.getElementById('goalModalDiag');
+    const mNoDiag = document.getElementById('goalModalNoDiag');
+
+    const GOALS = {
+      ski: {
+        title: 'Лыжные гонки',
+        sub: 'Подготовка к сезону и конкретным стартам',
+        result:
+          'Стабильный сезон без провалов, контроль пульсовых зон, уверенная техника и личный результат на целевой гонке.',
+        diag: true
+      },
+      tri: {
+        title: 'Триатлон',
+        sub: 'От спринта до полной дистанции Ironman 226',
+        result:
+          'Готовность пройти дистанцию ровно, без «пешеходной» части, с запасом на беговом отрезке.',
+        diag: true
+      },
+      bike: {
+        title: 'Велоспорт',
+        sub: 'Шоссе, гравий, бреветы и многодневки',
+        result:
+          'Рост пороговой мощности, способность держать темп на длинной дистанции и комфорт в седле на четвёртом часу.',
+        diag: true
+      },
+      longevity: {
+        title: 'Активное долголетие',
+        sub: 'Выносливость, энергия и качество жизни после 40',
+        result:
+          'Больше энергии в обычном дне, здоровое сердце, устойчивый вес и способность проходить длинные дистанции без страха.',
+        diag: false
+      }
+    };
+
+    let lastFocused = null;
+
+    const closeModal = () => {
+      modal.hidden = true;
+      document.body.classList.remove('modal-open');
+      if (lastFocused) lastFocused.focus();
+    };
+
+    const openModal = (key) => {
+      const data = GOALS[key];
+      if (!data) return;
+
+      mTitle.textContent = data.title;
+      mSub.textContent = data.sub;
+      mResult.innerHTML = '<b>Результат</b>' + data.result;
+      mDiag.hidden = !data.diag;
+      mNoDiag.hidden = data.diag;
+
+      lastFocused = document.activeElement;
+      modal.hidden = false;
+      document.body.classList.add('modal-open');
+      modal.querySelector('.modal__close').focus();
+    };
+
+    document.querySelectorAll('.goal').forEach((card) => {
+      card.classList.add('goal--clickable');
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('a[href]')) return;
+        openModal(card.dataset.goal);
+      });
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target.closest('[data-modal-close]')) {
+        closeModal();
+        return;
+      }
+      if (e.target.closest('a[href^="#"]')) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.hidden) closeModal();
+    });
+  }
 })();
