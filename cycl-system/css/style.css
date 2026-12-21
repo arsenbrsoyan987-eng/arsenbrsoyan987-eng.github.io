@@ -2311,7 +2311,7 @@ body.modal-open { overflow: hidden; }
 }
 
 /* ── преимущества циклических видов ── */
-.benefits__head { margin-top: clamp(56px, 7vw, 96px); }
+.benefits__section { padding-top: 0; }
 
 .benefits {
   display: grid;
