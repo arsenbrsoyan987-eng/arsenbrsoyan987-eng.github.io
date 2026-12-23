@@ -947,6 +947,7 @@ select:focus-visible {
 
 .coach__body .h2 { font-size: clamp(26px, 3.1vw, 44px); }
 .coach__body .muted { margin-bottom: 28px; }
+.coach__bio { color: var(--text); }
 
 .duties { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-soft); }
 .duties li {
