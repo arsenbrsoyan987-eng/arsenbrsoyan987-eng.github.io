@@ -914,7 +914,7 @@ select:focus-visible {
 .coach__photo { position: relative; border-radius: var(--r); overflow: hidden; }
 .coach__photo img {
   width: 100%;
-  aspect-ratio: 6 / 7;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
 }
 .coach__photo::after {
@@ -966,6 +966,41 @@ select:focus-visible {
   flex: 0 0 26px;
 }
 .duties b { color: var(--text); font-weight: 500; }
+
+.coach__awards { margin-top: clamp(36px, 5vw, 64px); }
+.coach__awards-title {
+  font-family: var(--ff-head);
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 500;
+  letter-spacing: .02em;
+  margin: 0 0 20px;
+}
+.awards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(24px, 4vw, 56px);
+  border-top: 1px solid var(--line-soft);
+}
+.awards li {
+  position: relative;
+  padding: 13px 0 13px 22px;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.awards li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 20px;
+  width: 9px; height: 5px;
+  border-left: 1.5px solid var(--ice);
+  border-bottom: 1.5px solid var(--ice);
+  transform: rotate(-45deg);
+}
 
 /* ────────────────────────────────────────── цены */
 
@@ -1751,7 +1786,8 @@ select:focus-visible {
   .diag { grid-template-columns: 1fr; }
   .diag__cta { position: static; }
   .coach { grid-template-columns: 1fr; }
-  .coach__photo img { aspect-ratio: 16 / 10; }
+  .coach__photo img { aspect-ratio: 1 / 1; }
+  .awards { grid-template-columns: 1fr; }
   .prices--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer__inner { grid-template-columns: 1fr 1fr; gap: 32px; }
 
