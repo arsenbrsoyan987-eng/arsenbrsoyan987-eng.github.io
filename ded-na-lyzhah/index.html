@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дед Мороз на лыжах — премиальное поздравление: живая упряжка с ватрушкой | Новый год 2027</title>
+  <meta name="description" content="Премиальное поздравление от Деда Мороза на лыжах: он впрягается в ватрушку вместо тройки лошадей в ватрушку и катает детей и взрослых. Шапки MOAX, Bjorn Daehlie, Odlo и сладости в подарок. Москва и область.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%E2%9B%B7%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#hero" class="logo" aria-label="Дед на лыжах — на главную">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <circle cx="24" cy="24" r="22" fill="none" stroke="#f2c14e" stroke-width="2"/>
+          <path d="M8 34 L38 14" stroke="#f2c14e" stroke-width="3" stroke-linecap="round"/>
+          <path d="M10 40 L40 20" stroke="#9fd8ff" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="27" cy="19" r="4" fill="#e8413c"/>
+          <path d="M24 24 q4 3 6 -1" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="logo__text">
+        <b>Дед на лыжах</b>
+        <small>премиальное поздравление</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#how">Как это работает</a>
+      <a href="#programs">Программы</a>
+      <a href="#corporate">Корпоративы</a>
+      <a href="#gifts">Шапки и сладости</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+
+    <div class="header__actions">
+      <a href="tel:+74951204567" class="header__phone">+7 (495) 120-45-67</a>
+      <a href="#order" class="btn btn--gold btn--sm">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="eyebrow">Премиальное поздравление от Деда Мороза на лыжах</span>
+        <h1>Дед Мороз <span class="accent">на&nbsp;лыжах</span><br>вместо тройки лошадей</h1>
+        <p class="hero__lead">
+          Дед Мороз встаёт на лыжи, впрягается в ватрушку — и превращается в живую упряжку.
+          В ватрушке сидят дети или взрослые, а Дед Мороз тянет её по снегу. Каждый гость
+          уносит с праздника шапку премиального лыжного бренда и сладости.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#programs" class="btn btn--gold">Выбрать программу</a>
+          <a href="#gifts" class="btn btn--ghost">Шапки и сладости</a>
+        </div>
+
+        <ul class="hero__badges">
+          <li><b>29–30 декабря</b><span>Снежный экспресс</span></li>
+          <li><b>31 декабря, 00:00</b><span>бой курантов</span></li>
+          <li><b>корпоративы</b><span>для компаний</span></li>
+          <li><b>6 моделей</b><span>шапки MOAX · Bjorn Daehlie · Odlo</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__art" aria-hidden="true">
+        <svg class="hero__svg" viewBox="0 0 620 580" role="img" aria-label="Дед Мороз на лыжах впряжён в ватрушку, в которой сидят дети">
+          <defs>
+            <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f04b43"/>
+              <stop offset="1" stop-color="#b81f1f"/>
+            </linearGradient>
+            <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffe08a"/>
+              <stop offset="1" stop-color="#d9a327"/>
+            </linearGradient>
+            <linearGradient id="snowdrift" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#eaf6ff"/>
+              <stop offset="1" stop-color="#9fc7ea"/>
+            </linearGradient>
+            <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#fff6d8"/>
+              <stop offset="1" stop-color="#f2c14e" stop-opacity="0.15"/>
+            </radialGradient>
+            <linearGradient id="tube" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#38b6ff"/>
+              <stop offset="1" stop-color="#1b5fb0"/>
+            </linearGradient>
+            <linearGradient id="tubeRim" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffe08a"/>
+              <stop offset="1" stop-color="#e0a52c"/>
+            </linearGradient>
+            <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="6"/>
+            </filter>
+          </defs>
+
+          <circle cx="470" cy="110" r="120" fill="url(#moon)" opacity="0.55"/>
+          <circle cx="470" cy="110" r="58" fill="#fff3cf" opacity="0.9"/>
+
+          <g opacity="0.5" fill="#12315c">
+            <path d="M70 300 L110 190 L150 300 Z"/>
+            <path d="M60 260 L110 150 L160 260 Z"/>
+            <path d="M95 350 L110 300 L125 350 Z"/>
+            <path d="M520 320 L560 210 L600 320 Z"/>
+            <path d="M510 280 L560 170 L610 280 Z"/>
+            <path d="M545 370 L560 320 L575 370 Z"/>
+            <path d="M180 330 L205 260 L230 330 Z"/>
+          </g>
+
+          <g stroke="#9fd8ff" stroke-width="2" stroke-linecap="round" opacity="0.75">
+            <g transform="translate(120 90)"><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7"/></g>
+            <g transform="translate(240 50) scale(0.7)"><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7"/></g>
+            <g transform="translate(330 130) scale(0.55)"><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7"/></g>
+            <g transform="translate(60 190) scale(0.5)"><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7"/></g>
+            <g transform="translate(560 200) scale(0.6)"><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7"/></g>
+            <g transform="translate(410 60) scale(0.45)"><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7"/></g>
+          </g>
+
+          <ellipse cx="310" cy="512" rx="292" ry="62" fill="url(#snowdrift)"/>
+          <ellipse cx="310" cy="528" rx="262" ry="44" fill="#ffffff" opacity="0.55"/>
+
+          <ellipse cx="300" cy="500" rx="250" ry="24" fill="#0b2142" opacity="0.28" filter="url(#soft)"/>
+
+          <!-- лыжи -->
+          <path d="M118 452 L430 470 Q452 471 452 458" fill="none" stroke="#f2c14e" stroke-width="9" stroke-linecap="round"/>
+          <path d="M150 478 L462 496 Q484 497 484 484" fill="none" stroke="#d9a327" stroke-width="9" stroke-linecap="round"/>
+
+          <!-- ватрушка с пассажирами -->
+          <g transform="translate(455 415)">
+            <ellipse cx="0" cy="55" rx="105" ry="20" fill="#0b2142" opacity="0.3" filter="url(#soft)"/>
+
+            <!-- спинка ватрушки -->
+            <ellipse cx="0" cy="-12" rx="86" ry="34" fill="url(#tube)"/>
+            <ellipse cx="0" cy="-12" rx="86" ry="34" fill="none" stroke="#ffe08a" stroke-width="4"/>
+
+            <!-- пассажир 1 -->
+            <g transform="translate(-34 -34)">
+              <path d="M-26 34 q6 -32 26 -32 q20 0 26 32 q-26 12 -52 0z" fill="#e8413c"/>
+              <circle cx="0" cy="-6" r="22" fill="#ffd9b8"/>
+              <path d="M-24 -12 q4 -26 24 -26 q20 0 24 26 q-24 -10 -48 0z" fill="#38b6ff"/>
+              <rect x="-26" y="-16" width="52" height="12" rx="6" fill="#ffffff"/>
+              <circle cx="0" cy="-42" r="9" fill="#ffffff"/>
+              <circle cx="-8" cy="-6" r="3" fill="#1b2a3d"/>
+              <circle cx="8" cy="-6" r="3" fill="#1b2a3d"/>
+              <path d="M-6 4 q6 6 12 0" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="-15" cy="1" r="5" fill="#ff8b7a" opacity="0.6"/>
+              <circle cx="15" cy="1" r="5" fill="#ff8b7a" opacity="0.6"/>
+            </g>
+
+            <!-- пассажир 2 -->
+            <g transform="translate(34 -30)">
+              <path d="M-26 34 q6 -32 26 -32 q20 0 26 32 q-26 12 -52 0z" fill="#1b5fb0"/>
+              <circle cx="0" cy="-6" r="22" fill="#ffd9b8"/>
+              <path d="M-24 -12 q4 -26 24 -26 q20 0 24 26 q-24 -10 -48 0z" fill="#f2c14e"/>
+              <rect x="-26" y="-16" width="52" height="12" rx="6" fill="#ffffff"/>
+              <circle cx="0" cy="-42" r="9" fill="#ffffff"/>
+              <circle cx="-8" cy="-6" r="3" fill="#1b2a3d"/>
+              <circle cx="8" cy="-6" r="3" fill="#1b2a3d"/>
+              <path d="M-6 4 q6 6 12 0" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="-15" cy="1" r="5" fill="#ff8b7a" opacity="0.6"/>
+              <circle cx="15" cy="1" r="5" fill="#ff8b7a" opacity="0.6"/>
+            </g>
+
+            <!-- корпус ватрушки -->
+            <ellipse cx="0" cy="18" rx="104" ry="46" fill="url(#tubeRim)"/>
+            <ellipse cx="0" cy="14" rx="98" ry="40" fill="url(#tube)"/>
+            <ellipse cx="0" cy="14" rx="98" ry="40" fill="none" stroke="#ffe08a" stroke-width="4"/>
+            <path d="M-86 20 q86 40 172 0" fill="none" stroke="#9fd8ff" stroke-width="3" opacity="0.6"/>
+            <path d="M-70 40 q70 22 140 0" fill="none" stroke="#ffe08a" stroke-width="3" opacity="0.5"/>
+            <path d="M-64 -6 q-14 -10 -26 -18" fill="none" stroke="#ffe08a" stroke-width="6" stroke-linecap="round"/>
+            <path d="M64 -6 q14 -10 26 -18" fill="none" stroke="#ffe08a" stroke-width="6" stroke-linecap="round"/>
+            <path d="M-52 30 q10 18 24 4" fill="none" stroke="#ffe08a" stroke-width="5" stroke-linecap="round"/>
+            <path d="M52 30 q-10 18 -24 4" fill="none" stroke="#ffe08a" stroke-width="5" stroke-linecap="round"/>
+          </g>
+
+          <!-- упряжь -->
+          <path d="M228 300 Q300 370 396 388" fill="none" stroke="#ffe08a" stroke-width="6" stroke-linecap="round"/>
+          <path d="M226 316 Q300 396 392 406" fill="none" stroke="#d9a327" stroke-width="5" stroke-linecap="round"/>
+
+          <!-- Дед Мороз -->
+          <g>
+            <path d="M118 250 L86 468" stroke="#c9d8e8" stroke-width="6" stroke-linecap="round"/>
+            <path d="M252 250 L284 452" stroke="#c9d8e8" stroke-width="6" stroke-linecap="round"/>
+            <ellipse cx="84" cy="470" rx="16" ry="6" fill="#9fd8ff"/>
+            <ellipse cx="286" cy="454" rx="16" ry="6" fill="#9fd8ff"/>
+
+            <path d="M148 400 L142 452" stroke="#7a1414" stroke-width="30" stroke-linecap="round"/>
+            <path d="M208 404 L214 456" stroke="#7a1414" stroke-width="30" stroke-linecap="round"/>
+            <path d="M120 448 h44 a12 12 0 0 1 12 12 h-68 a10 10 0 0 1 12 -12z" fill="#3a1010"/>
+            <path d="M196 452 h44 a12 12 0 0 1 12 12 h-68 a10 10 0 0 1 12 -12z" fill="#3a1010"/>
+
+            <path d="M132 240 q44 -26 92 0 q18 60 14 150 q-60 22 -120 0 q-4 -90 14 -150z" fill="url(#coat)"/>
+            <path d="M132 240 q44 -26 92 0 q18 60 14 150 q-60 22 -120 0 q-4 -90 14 -150z" fill="none" stroke="#8f1414" stroke-width="3"/>
+            <path d="M120 384 q58 22 118 0 q2 14 -2 22 q-58 20 -114 0 q-4 -10 -2 -22z" fill="#ffffff"/>
+            <path d="M178 238 V396" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity="0.95"/>
+            <rect x="122" y="322" width="118" height="22" rx="10" fill="url(#gold)"/>
+            <rect x="166" y="318" width="30" height="30" rx="8" fill="#ffe08a" stroke="#b9821f" stroke-width="3"/>
+
+            <path d="M136 262 q-30 30 -26 74" fill="none" stroke="url(#coat)" stroke-width="30" stroke-linecap="round"/>
+            <path d="M220 262 q28 30 22 70" fill="none" stroke="url(#coat)" stroke-width="30" stroke-linecap="round"/>
+            <circle cx="110" cy="330" r="19" fill="#ffffff"/>
+            <circle cx="244" cy="328" r="19" fill="#ffffff"/>
+            <circle cx="106" cy="344" r="16" fill="#e8413c"/>
+            <circle cx="248" cy="342" r="16" fill="#e8413c"/>
+
+            <circle cx="178" cy="180" r="56" fill="#ffd9b8"/>
+            <path d="M124 190 q-8 66 54 92 q62 -26 54 -92 q-22 24 -54 24 q-32 0 -54 -24z" fill="#f4f9ff"/>
+            <path d="M150 250 q28 20 56 0" fill="none" stroke="#cfe3f5" stroke-width="4" stroke-linecap="round"/>
+            <path d="M178 204 q-34 -14 -44 8 q26 14 44 -2 q18 16 44 2 q-10 -22 -44 -8z" fill="#ffffff"/>
+            <ellipse cx="178" cy="198" rx="12" ry="10" fill="#ff9e8f"/>
+            <circle cx="156" cy="182" r="6" fill="#1b2a3d"/>
+            <circle cx="200" cy="182" r="6" fill="#1b2a3d"/>
+            <circle cx="158" cy="180" r="2" fill="#ffffff" opacity="0.85"/>
+            <circle cx="202" cy="180" r="2" fill="#ffffff" opacity="0.85"/>
+            <path d="M145 171 q12 -9 22 -2" stroke="#f4f9ff" stroke-width="5" stroke-linecap="round"/>
+            <path d="M211 171 q-12 -9 -22 -2" stroke="#f4f9ff" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="144" cy="198" r="9" fill="#ff8b7a" opacity="0.55"/>
+            <circle cx="212" cy="198" r="9" fill="#ff8b7a" opacity="0.55"/>
+
+            <path d="M120 146 q58 -66 116 0 q-58 -22 -116 0z" fill="#e8413c"/>
+            <path d="M120 146 q58 -66 116 0 q-58 -22 -116 0z" fill="none" stroke="#8f1414" stroke-width="3"/>
+            <rect x="112" y="140" width="132" height="30" rx="15" fill="#ffffff"/>
+            <path d="M236 150 q34 -18 26 26 q-4 20 -22 16 q14 -16 4 -24z" fill="#ffffff"/>
+            <circle cx="262" cy="196" r="13" fill="#f4f9ff"/>
+            <path d="M178 100 V124 M166 106 L190 118 M190 106 L166 118" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/>
+          </g>
+
+          <!-- мешок с шапками и сладостями -->
+          <g transform="translate(72 372)">
+            <path d="M0 34 q6 -44 40 -46 q34 2 40 46 q-40 20 -80 0z" fill="#8f1414"/>
+            <path d="M0 34 q6 -44 40 -46 q34 2 40 46 q-40 20 -80 0z" fill="none" stroke="#ffe08a" stroke-width="3"/>
+            <path d="M20 -12 q20 12 40 0" fill="none" stroke="#ffe08a" stroke-width="5"/>
+            <path d="M24 -14 q16 -16 32 0 q-16 8 -32 0z" fill="#ffe08a"/>
+            <path d="M18 8 q14 -16 28 0 q-14 6 -28 0z" fill="#38b6ff" opacity="0.9"/>
+            <circle cx="52" cy="24" r="8" fill="#f2c14e"/>
+          </g>
+
+          <g fill="#ffe08a">
+            <circle cx="330" cy="210" r="4" opacity="0.9"/>
+            <circle cx="356" cy="260" r="3" opacity="0.7"/>
+            <circle cx="60" cy="300" r="3" opacity="0.7"/>
+            <circle cx="410" cy="330" r="4" opacity="0.8"/>
+            <circle cx="300" cy="120" r="3" opacity="0.6"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАК ЭТО РАБОТАЕТ -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Аттракцион, а не просто визит</span>
+        <h2>Как это работает</h2>
+        <p>Дед Мороз впрягается в ватрушку вместо тройки лошадей и катает гостей. Праздник приезжает туда, где вам удобно: во двор, на дачу, в парк или в офис.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <span class="step__num">01</span>
+          <h3>Оставляете заявку</h3>
+          <p>Пишете дату, время, адрес и число гостей. Мы подбираем формат под детей или взрослую компанию.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__num">02</span>
+          <h3>Дед Мороз в упряжке</h3>
+          <p>Дед Мороз надевает лыжи, берёт палки и впрягается в ватрушку. Дальше он везёт гостей сам, без лошадей.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__num">03</span>
+          <h3>Катание в ватрушке</h3>
+          <p>Гости по очереди садятся в ватрушку, Дед Мороз тянет её по снегу под звон колокольчика. Фото в упряжке — обязательная часть праздника.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__num">04</span>
+          <h3>Шапки и сладости</h3>
+          <p>Каждому гостю — шапка премиального лыжного бренда и набор сладостей: конфеты, чернослив, курага.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРОГРАММЫ -->
+  <section class="section section--alt" id="programs">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Форматы визита</span>
+        <h2>Программы Деда Мороза на лыжах</h2>
+        <p>В основе каждой программы — один аттракцион: Дед Мороз на лыжах тянет ватрушку с гостями. Отличаются дата, формат и масштаб.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__top">
+            <span class="card__tag">29–30 декабря</span>
+            <h3>Снежный экспресс</h3>
+            <p class="card__sub">20 минут · для двора и дачи</p>
+          </div>
+          <div class="card__price"><span>от</span> 6 900 ₽</div>
+          <ul class="card__list">
+            <li>Выход Деда Мороза на лыжах, впряжённого в ватрушку</li>
+            <li>Катание детей в ватрушке</li>
+            <li>Весёлые старты и конкурсы вокруг упряжки</li>
+            <li>Шапка премиального лыжного бренда каждому ребёнку</li>
+            <li>Сладости: конфеты, чернослив, курага</li>
+            <li>Фото в ватрушке с Дедом Морозом</li>
+          </ul>
+          <a href="#order" class="btn btn--outline" data-program="express">Забронировать</a>
+        </article>
+
+        <article class="card card--featured reveal">
+          <span class="card__ribbon">Премиум</span>
+          <div class="card__top">
+            <span class="card__tag">31 декабря, 00:00</span>
+            <h3>Бой курантов</h3>
+            <p class="card__sub">Под бой курантов · премиальное поздравление</p>
+          </div>
+          <div class="card__price"><span>от</span> 45 000 ₽</div>
+          <ul class="card__list">
+            <li>Премиальный выход Деда Мороза на лыжах в упряжке</li>
+            <li>Катание гостей в ватрушке под бой курантов</li>
+            <li>Новогоднее приветствие и хоровод</li>
+            <li>Шапки премиальных брендов MOAX, Bjorn Daehlie, Odlo</li>
+            <li>Премиальный набор сладостей каждому гостю</li>
+            <li>Фотосессия с Дедом Морозом в упряжке</li>
+          </ul>
+          <a href="#order" class="btn btn--gold" data-program="premium">Забронировать</a>
+        </article>
+
+        <article class="card reveal" id="corporate">
+          <div class="card__top">
+            <span class="card__tag">Для компаний</span>
+            <h3>Корпоратив</h3>
+            <p class="card__sub">Для офиса и команды · 30 минут</p>
+          </div>
+          <div class="card__price">25 000 ₽</div>
+          <ul class="card__list">
+            <li>Дед Мороз на лыжах в упряжке с ватрушкой</li>
+            <li>Катание сотрудников и руководителей</li>
+            <li>Командные конкурсы и новогодние поздравления</li>
+            <li>Шапки премиальных лыжных брендов участникам</li>
+            <li>Сладости: конфеты, чернослив, курага</li>
+            <li>Фото команды в упряжке</li>
+          </ul>
+          <a href="#order" class="btn btn--outline" data-program="corporate">Забронировать</a>
+        </article>
+      </div>
+
+      <p class="note">Ватрушку привозим свою — надёжную, проверенную на сотнях спусков.</p>
+    </div>
+  </section>
+
+  <!-- ШАПКИ И СЛАДОСТИ -->
+  <section class="section" id="gifts">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Вручает лично Дед Мороз</span>
+        <h2>Шапки и сладости</h2>
+        <p>В подарок каждому гостю — шапка премиального лыжного бренда и набор сладостей. Никаких пластиковых безделушек.</p>
+      </div>
+
+      <h3 class="gifts__subtitle">Шапки премиальных лыжных брендов</h3>
+      <div class="souvenirs">
+        <article class="souvenir reveal">
+          <div class="souvenir__photo">
+            <img src="img/moax-olive.jpg" alt="Оливковая шапка MOAX" loading="lazy">
+          </div>
+          <span class="brand-tag">MOAX</span>
+          <h3>Шапка MOAX Club</h3>
+          <p>Оливковая вязаная шапка с логотипом MOAX. Плотная посадка по голове.</p>
+        </article>
+
+        <article class="souvenir reveal">
+          <div class="souvenir__photo">
+            <img src="img/moax-light.jpg" alt="Белая шапка MOAX с триколором" loading="lazy">
+          </div>
+          <span class="brand-tag">MOAX</span>
+          <h3>Шапка MOAX Light</h3>
+          <p>Белая лыжная шапка с полосой триколора. Дышащая, держит форму.</p>
+        </article>
+
+        <article class="souvenir reveal">
+          <div class="souvenir__photo">
+            <img src="img/bjorn-polyknit.jpg" alt="Шапка Bjorn Daehlie Polyknit, бирюзовая" loading="lazy">
+          </div>
+          <span class="brand-tag">Bjorn Daehlie</span>
+          <h3>Шапка Bjorn Daehlie Polyknit</h3>
+          <p>Бирюзовая лыжная бини из полиэстера. Логотип Dæhlie на передней стороне.</p>
+        </article>
+
+        <article class="souvenir reveal">
+          <div class="souvenir__photo">
+            <img src="img/bjorn-flag.jpg" alt="Шапка Bjorn Daehlie Mesh, чёрная с флагом Норвегии" loading="lazy">
+          </div>
+          <span class="brand-tag">Bjorn Daehlie</span>
+          <h3>Шапка Bjorn Daehlie Mesh</h3>
+          <p>Чёрная лыжная шапка с флагом Норвегии. Сетчатые вставки для вентиляции.</p>
+        </article>
+
+        <article class="souvenir reveal">
+          <div class="souvenir__photo">
+            <img src="img/odlo-knit.jpg" alt="Чёрно-серая вязаная шапка Odlo" loading="lazy">
+          </div>
+          <span class="brand-tag">Odlo</span>
+          <h3>Шапка Odlo Knit</h3>
+          <p>Вязаная шапка с логотипом Odlo. Чёрно-серый меланж, мягкая посадка.</p>
+        </article>
+
+        <article class="souvenir reveal">
+          <div class="souvenir__photo">
+            <img src="img/odlo-classic.jpg" alt="Шапка Odlo Classic, красная" loading="lazy">
+          </div>
+          <span class="brand-tag">Odlo</span>
+          <h3>Шапка Odlo Classic</h3>
+          <p>Красная спортивная шапка Odlo. Плотная посадка, плоские швы.</p>
+        </article>
+      </div>
+
+      <h3 class="gifts__subtitle">Сладости</h3>
+      <div class="souvenirs">
+        <article class="souvenir reveal">
+          <div class="souvenir__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="56" height="56"><rect x="10" y="20" width="44" height="30" rx="8" fill="#e8413c"/><rect x="10" y="20" width="44" height="30" rx="8" fill="none" stroke="#ffe08a" stroke-width="3"/><path d="M32 20v30" stroke="#ffe08a" stroke-width="5"/><path d="M32 20c-6-8-14-6-12 0 2 4 8 3 12 0 6-8 14-6 12 0-2 4-8 3-12 0z" fill="#ffe08a"/></svg>
+          </div>
+          <h3>Конфеты и шоколад</h3>
+          <p>Набор новогодних конфет, шоколадных снежинок и мандаринов в крафтовом пакете.</p>
+        </article>
+
+        <article class="souvenir reveal">
+          <div class="souvenir__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="56" height="56"><ellipse cx="24" cy="34" rx="12" ry="16" fill="#5a2d6b"/><ellipse cx="42" cy="32" rx="11" ry="14" fill="#c97b2c"/><path d="M24 18c2-4 6-4 8 0" fill="none" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/><path d="M42 18c2-4 6-4 8 0" fill="none" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Чернослив и курага</h3>
+          <p>Отборный чернослив и курага — полезная часть сладкого набора.</p>
+        </article>
+
+        <article class="souvenir reveal">
+          <div class="souvenir__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="56" height="56"><circle cx="32" cy="34" r="18" fill="#f2a12c"/><path d="M32 16c2-6 8-8 12-6-2 4-6 6-12 6z" fill="#3f8f3f"/><path d="M24 30c2-3 6-4 8-2" fill="none" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Мандарины и пряники</h3>
+          <p>Сочные мандарины и пряники в глазури — атмосфера Нового года в одном пакете.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section section--alt" id="reviews">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Уже прокатились</span>
+        <h2>Отзывы</h2>
+      </div>
+      <div class="reviews">
+        <blockquote class="review reveal">
+          <p>«Дед Мороз выехал из-за дома на лыжах, впряжённый в ватрушку — дети закричали так, что соседи вышли с балконов. Катали всех по очереди, шапки носят до сих пор».</p>
+          <footer><b>Мария</b><span>ЖК «Новая Рига», 8 детей</span></footer>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Настоящий аттракцион: взрослые толкались, чтобы прокатиться в ватрушке. Дед Мороз в упряжке — это гораздо веселее обычного визита».</p>
+          <footer><b>Екатерина</b><span>Красногорск, дача</span></footer>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Заказывали корпоратив — 25 человек, и ни одного скучающего. Отдельное спасибо за шапки и сладости: не безделушки, а приятные вещи».</p>
+          <footer><b>Артём</b><span>КП «Лесной», 25 сотрудников</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container container--narrow">
+      <div class="section__head">
+        <span class="eyebrow">Отвечает помощник Деда Мороза</span>
+        <h2>Частые вопросы</h2>
+      </div>
+
+      <div class="faq">
+        <details class="faq__item" open>
+          <summary>Как устроен аттракцион?</summary>
+          <p>Дед Мороз надевает лыжи, впрягается в ватрушку вместо тройки лошадей и тянет её. Гости по очереди садятся в ватрушку, Дед Мороз катает их по снегу под звон колокольчика.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Где можно провести праздник?</summary>
+          <p>Двор жилого комплекса, детская площадка, парк, дача, коттеджный посёлок, горка, каток, а для корпоратива — территория офиса или площадка рядом.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Сколько гостей можно прокатить?</summary>
+          <p>Снежный экспресс — до 12 гостей, премиум под бой курантов — до 20, корпоратив — до 40 человек. Если гостей больше, предупредите заранее: возьмём помощника.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Что получает каждый гость?</summary>
+          <p>Шапку премиального лыжного бренда (MOAX, Bjorn Daehlie или Odlo) и набор сладостей: конфеты, чернослив, курагу, мандарины и пряники.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Нужно ли электричество и музыка?</summary>
+          <p>Для программ до 40 минут достаточно портативной колонки — привозим с собой. Для больших корпоративов лучше договориться о розетке заранее.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Как забронировать дату?</summary>
+          <p>Оставьте заявку на сайте или позвоните по телефону +7 (495) 120-45-67. Менеджер уточнит адрес, число гостей и подтвердит время.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФОРМА -->
+  <section class="section section--alt" id="order">
+    <div class="container">
+      <div class="order">
+        <div class="order__info">
+          <span class="eyebrow">Бронирование</span>
+          <h2>Оставьте заявку — Дед Мороз выйдет на лыжню</h2>
+          <p>Перезвоним в течение 15 минут, уточним адрес, возраст гостей и подберём формат. В декабре свободные окна разбирают быстро.</p>
+          <ul class="order__contacts">
+            <li><span>Телефон</span><a href="tel:+74951204567">+7 (495) 120-45-67</a></li>
+            <li><span>Telegram / WhatsApp</span><a href="https://t.me/" target="_blank" rel="noopener">@ded_na_lyzhah</a></li>
+            <li><span>Почта</span><a href="mailto:hello@dednalyzhah.ru">hello@dednalyzhah.ru</a></li>
+            <li><span>Время работы</span><b>ежедневно, 09:00–22:00</b></li>
+          </ul>
+        </div>
+
+        <form class="order__form" id="orderForm" novalidate>
+          <div class="field">
+            <label for="orderName">Ваше имя *</label>
+            <input type="text" id="orderName" name="name" placeholder="Как к вам обращаться" autocomplete="name">
+            <span class="error" data-error-for="orderName"></span>
+          </div>
+
+          <div class="field">
+            <label for="orderPhone">Телефон *</label>
+            <input type="tel" id="orderPhone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+            <span class="error" data-error-for="orderPhone"></span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="orderDate">Дата</label>
+              <input type="date" id="orderDate" name="date">
+            </div>
+            <div class="field">
+              <label for="orderGuests">Гостей</label>
+              <input type="number" id="orderGuests" name="guests" min="1" max="60" value="5">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="orderProgram">Программа</label>
+            <select id="orderProgram" name="program">
+              <option value="express">Снежный экспресс · 29–30 декабря</option>
+              <option value="premium" selected>Бой курантов · 31 декабря, 00:00</option>
+              <option value="corporate">Корпоратив · для компаний</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="orderAddress">Адрес или район</label>
+            <input type="text" id="orderAddress" name="address" placeholder="ЖК, улица, посёлок">
+          </div>
+
+          <div class="field">
+            <label for="orderComment">Комментарий</label>
+            <textarea id="orderComment" name="comment" rows="3" placeholder="Возраст гостей, пожелания, есть ли горка"></textarea>
+          </div>
+
+          <label class="check check--consent">
+            <input type="checkbox" id="orderConsent" name="consent">
+            <span>Согласен на обработку персональных данных</span>
+          </label>
+          <span class="error" data-error-for="orderConsent"></span>
+
+          <button type="submit" class="btn btn--gold btn--block">Отправить заявку</button>
+          <p class="form-success" id="formSuccess" hidden>Заявка отправлена! Помощник Деда Мороза свяжется с вами в течение 15 минут.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <b>Дед на лыжах</b>
+      <p>Премиальное поздравление от Деда Мороза на лыжах: живая упряжка с ватрушкой, шапки премиальных лыжных брендов и сладости каждому гостю. Москва и Московская область.</p>
+    </div>
+    <div class="footer__col">
+      <b>Разделы</b>
+      <a href="#programs">Программы</a>
+      <a href="#corporate">Корпоративы</a>
+      <a href="#gifts">Шапки и сладости</a>
+      <a href="#faq">Вопросы</a>
+    </div>
+    <div class="footer__col">
+      <b>Контакты</b>
+      <a href="tel:+74951204567">+7 (495) 120-45-67</a>
+      <a href="mailto:hello@dednalyzhah.ru">hello@dednalyzhah.ru</a>
+      <span>Москва и Московская область</span>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© 2026–2027 «Дед на лыжах». Цены не являются публичной офертой.</span>
+    <span>Сделано с любовью к снегу и мандаринам</span>
+  </div>
+</footer>
+
+<a href="#order" class="mobile-cta" id="mobileCta">Забронировать дату</a>
+
+<script src="script.js"></script>
+</body>
+</html>
